@@ -1,0 +1,43 @@
+.anki-flashcards {
+  display: grid;
+  gap: 0.75rem;
+  padding: 1rem 1.25rem 2rem;
+  max-width: 52rem;
+}
+
+.anki-flashcards form,
+.anki-flashcards article {
+  display: grid;
+  gap: 0.5rem;
+}
+
+.anki-flashcards input,
+.anki-flashcards textarea,
+.anki-flashcards select,
+.anki-flashcards button {
+  font: inherit;
+}
+
+.anki-flashcards h2 {
+  margin: 0.5rem 0 0;
+  font-size: 1rem;
+}
+
+.anki-flashcards .anki-decks {
+  display: grid;
+  gap: 0.5rem;
+}
+
+.anki-flashcards textarea {
+  min-height: 4.5rem;
+}
+
+.anki-flashcards article {
+  border: 1px solid var(--border);
+  border-radius: 0.6rem;
+  padding: 0.75rem;
+}
+
+.anki-flashcards [role="alert"] {
+  color: #b42318;
+}

@@ -1,0 +1,33 @@
+.teaching-research {
+  display: grid;
+  gap: 0.85rem;
+  padding: 1rem 1.25rem 2rem;
+  max-width: 52rem;
+}
+
+.teaching-research form,
+.teaching-research article {
+  display: grid;
+  gap: 0.5rem;
+}
+
+.teaching-research input,
+.teaching-research button,
+.teaching-research select {
+  font: inherit;
+}
+
+.teaching-research article {
+  border: 1px solid var(--border);
+  border-radius: 0.6rem;
+  padding: 0.75rem;
+}
+
+.teaching-research [role="alert"] {
+  color: #b42318;
+}
+
+.teaching-research pre {
+  white-space: pre-wrap;
+  margin: 0;
+}

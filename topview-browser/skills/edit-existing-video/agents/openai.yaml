@@ -1,0 +1,13 @@
+interface:
+  display_name: "Edit an existing video"
+  short_description: "Trim, join, extend or clean up a clip"
+  default_prompt: "Use $edit-existing-video to trim the first two seconds of my video and keep the sound in sync."
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "topview-browser"
+      description: "Topview MCP server"
+      transport: "streamable_http"
+      url: "https://mcp-browser.topview.ai"
+policy:
+  allow_implicit_invocation: true

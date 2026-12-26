@@ -1,0 +1,46 @@
+---
+name: script-to-video
+description: Turn an idea, script or article into a finished video of 30 seconds to 10 minutes, made from new scenes. Use for "turn my script into a video", explainers, brand films and animated stories. Not for a series (use topview-drama-studio), a product ad (use product-video-ads) or one clip (use quick-image-or-clip).
+---
+
+# Script to video
+
+Before choosing a format or presenting a plan, follow [interactive cards](references/interactive-cards.md). Keep specific instructions intact and skip unnecessary choices. For a standalone two-minute story default to Canvas.
+
+Deliver a complete multi-scene video that covers what the user wrote. What the user asks for outranks the defaults in this skill.
+
+When the Topview tool accepts attribution, include `topviewSkill: "script-to-video"` at the top level of the tool arguments for usage statistics.
+
+## Keep the conversation short
+
+The conversation holds a few sentences and pictures. The work is shown in Topview beside it ([where things are shown](references/workspace-view.md)):
+
+- When this app can show web pages beside the conversation, such as an in-app browser, open the project there, visible to the user, as soon as it exists and before you reply: a Canvas once created, a Board after the first submission (`boardUrl`). Keep it open and load later addresses into the same tab.
+- Embed every picture the user should look at as a Markdown image in the reply, never only as a link.
+- Long text, such as a full script or a scene list, goes onto the Canvas when there is one.
+
+## Send elsewhere
+
+- A series, episodes, or a novel adapted into drama: `$topview-drama-studio`
+- An ad that sells one product: `$product-video-ads` or `$ugc-video-ads`
+- One short shot: `$quick-image-or-clip`
+- One presenter speaking the whole script to camera: `$talking-avatar-video`
+- Sketching a layout, or one place reused across scenes as a 3D world: `$sketch-and-3d-scenes`
+- Longer than 10 minutes: plan chapters with [module routing](references/module-routing.md)
+
+## Steps
+
+1. **Fix the goal.** Audience, purpose, length, ratio, language, and whether the script is final. A final script is kept word for word. An idea or article is turned into a script for approval. Ask at most three questions, with suggested answers.
+2. **Plan the scenes.** For writing alone, deliver the text and stop. For linked production default to Canvas unless the user selected another compatible route. Reuse the existing project or create one named after the work and open it beside the conversation ([where things are shown](references/workspace-view.md)). Write the script and the scene plan onto it as text cards, following [formats and scene plan](references/formats-and-scene-plan.md) and [Canvas production](references/canvas-production.md). If the text is longer than the requested length, mark on the cards what would be cut and let the user decide; never shorten it silently.
+3. **Decide the sound now**, because it changes every clip: people speaking on camera, voice-over in each clip, or one narrator track added in the web editor. Canvas production explains what each can deliver.
+4. **Review the scene plan once.** Show a concise video brief with the timed scenes and lines. Group a long script into sequences and leave the detailed script on the Canvas. After creative approval confirm the estimated total for the full request once ([cost and approval](references/cost-and-approval.md)).
+5. **Set the look.** Bring in the user's material with [media inputs](references/media-inputs.md). Make one image for each recurring person, place or object with [film prompts](references/film-prompts.md), starting with the most used. Get the first one approved before the others.
+6. **Test one scene** that contains the hardest requirement, such as the main character speaking. Show it for content review and continue within the approved total.
+7. **Produce in scene order.** Keep the state of each scene on its card: finished, failed or waiting. In the conversation, one or two sentences per checkpoint, with the new picture when there is one.
+8. **Join, export and check** the whole video for story coverage, continuity and complete lines. Deliver the file and the work left for the web editor, such as captions or music level. The Canvas beside the conversation already shows the edit.
+
+## Do not
+
+- Compress a multi-scene script into one short clip because that is easier.
+- Start all scenes before one has been seen.
+- Present generated pictures as real footage of events, places or people in factual videos.

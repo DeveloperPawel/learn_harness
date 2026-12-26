@@ -1,0 +1,1373 @@
+[
+  {
+    "slug": "biology",
+    "title": "MCAT Biology Review 2026-2027",
+    "section": "Biological and Biochemical Foundations of Living Systems",
+    "source_epub": "MCAT Biology Review 2026-2027 -- Alexander Stone Macnow (Ed) -- 2025 -- Kaplan Test Prep -- cc452c192e612c80d66369966cac72bb -- Anna\u2019s Archive.epub",
+    "chapters": [
+      {
+        "key": "chapter01",
+        "number": 1,
+        "title": "Chapter 1: The Cell",
+        "sections": [
+          "1.1 Cell Theory",
+          "1.2 Eukaryotic Cells",
+          "1.3 Classification and Structure of Prokaryotic Cells",
+          "1.4 Genetics and Growth of Prokaryotic Cells",
+          "1.5 Viruses and Subviral Particles"
+        ],
+        "pdf": "books/biology/01-chapter-1-the-cell.pdf",
+        "pages": 59,
+        "bytes": 6234543,
+        "text_chars": 97185
+      },
+      {
+        "key": "chapter02",
+        "number": 2,
+        "title": "Chapter 2: Reproduction",
+        "sections": [
+          "2.1 The Cell Cycle and Mitosis",
+          "2.2 Meiosis",
+          "2.3 The Reproductive System"
+        ],
+        "pdf": "books/biology/02-chapter-2-reproduction.pdf",
+        "pages": 47,
+        "bytes": 3536291,
+        "text_chars": 75117
+      },
+      {
+        "key": "chapter03",
+        "number": 3,
+        "title": "Chapter 3: Embryogenesis and Development",
+        "sections": [
+          "3.1 Early Developmental Stages",
+          "3.2 Mechanisms of Development",
+          "3.3 Fetal Circulation",
+          "3.4 Gestation and Birth"
+        ],
+        "pdf": "books/biology/03-chapter-3-embryogenesis-and-development.pdf",
+        "pages": 46,
+        "bytes": 3879780,
+        "text_chars": 76451
+      },
+      {
+        "key": "chapter04",
+        "number": 4,
+        "title": "Chapter 4: The Nervous System",
+        "sections": [
+          "4.1 Cells of the Nervous System",
+          "4.2 Transmission of Neural Impulses",
+          "4.3 Organization of the Human Nervous System"
+        ],
+        "pdf": "books/biology/04-chapter-4-the-nervous-system.pdf",
+        "pages": 45,
+        "bytes": 4111848,
+        "text_chars": 73285
+      },
+      {
+        "key": "chapter05",
+        "number": 5,
+        "title": "Chapter 5: The Endocrine System",
+        "sections": [
+          "5.1 Mechanisms of Hormone Action",
+          "5.2 Endocrine Organs and Hormones"
+        ],
+        "pdf": "books/biology/05-chapter-5-the-endocrine-system.pdf",
+        "pages": 50,
+        "bytes": 3610331,
+        "text_chars": 82417
+      },
+      {
+        "key": "chapter06",
+        "number": 6,
+        "title": "Chapter 6: The Respiratory System",
+        "sections": [
+          "6.1 Anatomy and Mechanism of Breathing",
+          "6.2 Functions of the Respiratory System"
+        ],
+        "pdf": "books/biology/06-chapter-6-the-respiratory-system.pdf",
+        "pages": 31,
+        "bytes": 2204989,
+        "text_chars": 53919
+      },
+      {
+        "key": "chapter07",
+        "number": 7,
+        "title": "Chapter 7: The Cardiovascular System",
+        "sections": [
+          "7.1 Anatomy of the Cardiovascular System",
+          "7.2 Blood",
+          "7.3 Physiology of the Cardiovascular System"
+        ],
+        "pdf": "books/biology/07-chapter-7-the-cardiovascular-system.pdf",
+        "pages": 53,
+        "bytes": 4182293,
+        "text_chars": 95905
+      },
+      {
+        "key": "chapter08",
+        "number": 8,
+        "title": "Chapter 8: The Immune System",
+        "sections": [
+          "8.1 Structure of the Immune System",
+          "8.2 The Innate Immune System",
+          "8.3 The Adaptive Immune System",
+          "8.4 The Lymphatic System"
+        ],
+        "pdf": "books/biology/08-chapter-8-the-immune-system.pdf",
+        "pages": 43,
+        "bytes": 3302476,
+        "text_chars": 77358
+      },
+      {
+        "key": "chapter09",
+        "number": 9,
+        "title": "Chapter 9: The Digestive System",
+        "sections": [
+          "9.1 Anatomy of the Digestive System",
+          "9.2 Ingestion and Digestion",
+          "9.3 Accessory Organs of Digestion",
+          "9.4 Absorption and Defecation"
+        ],
+        "pdf": "books/biology/09-chapter-9-the-digestive-system.pdf",
+        "pages": 40,
+        "bytes": 2917282,
+        "text_chars": 72448
+      },
+      {
+        "key": "chapter10",
+        "number": 10,
+        "title": "Chapter 10: Homeostasis",
+        "sections": [
+          "10.1 The Excretory System",
+          "10.2 Skin"
+        ],
+        "pdf": "books/biology/10-chapter-10-homeostasis.pdf",
+        "pages": 36,
+        "bytes": 2964540,
+        "text_chars": 63369
+      },
+      {
+        "key": "chapter11",
+        "number": 11,
+        "title": "Chapter 11: The Musculoskeletal System",
+        "sections": [
+          "11.1 The Muscular System",
+          "11.2 The Skeletal System"
+        ],
+        "pdf": "books/biology/11-chapter-11-the-musculoskeletal-system.pdf",
+        "pages": 41,
+        "bytes": 3732275,
+        "text_chars": 62453
+      },
+      {
+        "key": "chapter12",
+        "number": 12,
+        "title": "Chapter 12: Genetics and Evolution",
+        "sections": [
+          "12.1 Fundamental Concepts of Genetics",
+          "12.2 Changes in the Gene Pool",
+          "12.3 Analytical Approaches in Genetics",
+          "12.4 Evolution"
+        ],
+        "pdf": "books/biology/12-chapter-12-genetics-and-evolution.pdf",
+        "pages": 59,
+        "bytes": 2564719,
+        "text_chars": 97449
+      },
+      {
+        "key": "glossary",
+        "number": null,
+        "title": "Glossary",
+        "sections": [],
+        "pdf": "books/biology/glossary.pdf",
+        "pages": 34,
+        "bytes": 337193,
+        "text_chars": 61760
+      }
+    ]
+  },
+  {
+    "slug": "biochemistry",
+    "title": "MCAT Biochemistry Review 2026-2027",
+    "section": "Biological and Biochemical Foundations of Living Systems",
+    "source_epub": "MCAT Biochemistry Review 2026-2027 -- Kaplan Test Prep -- 2025 -- Kaplan Test Prep -- c5c27067384e775d7232db5f8533ed8b -- Anna\u2019s Archive.epub",
+    "chapters": [
+      {
+        "key": "chapter01",
+        "number": 1,
+        "title": "Chapter 1: Amino Acids, Peptides, and Proteins",
+        "sections": [
+          "1.1 Amino Acids Found in Proteins",
+          "1.2 Acid\u2013Base Chemistry of Amino Acids",
+          "1.3 Peptide Bond Formation and Hydrolysis",
+          "1.4 Primary and Secondary Protein Structure",
+          "1.5 Tertiary and Quaternary Protein Structure",
+          "1.6 Denaturation"
+        ],
+        "pdf": "books/biochemistry/01-chapter-1-amino-acids-peptides-and-proteins.pdf",
+        "pages": 56,
+        "bytes": 3529705,
+        "text_chars": 73917
+      },
+      {
+        "key": "chapter02",
+        "number": 2,
+        "title": "Chapter 2: Enzymes",
+        "sections": [
+          "2.1 Enzymes as Biological Catalysts",
+          "2.2 Mechanisms of Enzyme Activity",
+          "2.3 Enzyme Kinetics",
+          "2.4 Effects of Local Conditions on Enzyme Activity",
+          "2.5 Regulation of Enzyme Activity"
+        ],
+        "pdf": "books/biochemistry/02-chapter-2-enzymes.pdf",
+        "pages": 52,
+        "bytes": 4006743,
+        "text_chars": 75456
+      },
+      {
+        "key": "chapter03",
+        "number": 3,
+        "title": "Chapter 3: Nonenzymatic Protein Function and Protein Analysis",
+        "sections": [
+          "3.1 Cellular Functions",
+          "3.2 Biosignaling",
+          "3.3 Protein Isolation",
+          "3.4 Protein Analysis"
+        ],
+        "pdf": "books/biochemistry/03-chapter-3-nonenzymatic-protein-function-and-protein-analysis.pdf",
+        "pages": 44,
+        "bytes": 6860302,
+        "text_chars": 69004
+      },
+      {
+        "key": "chapter04",
+        "number": 4,
+        "title": "Chapter 4: Carbohydrate Structure and Function",
+        "sections": [
+          "4.1 Carbohydrate Classification",
+          "4.2 Cyclic Sugar Molecules",
+          "4.3 Monosaccharides",
+          "4.4 Complex Carbohydrates"
+        ],
+        "pdf": "books/biochemistry/04-chapter-4-carbohydrate-structure-and-function.pdf",
+        "pages": 41,
+        "bytes": 2568838,
+        "text_chars": 49266
+      },
+      {
+        "key": "chapter05",
+        "number": 5,
+        "title": "Chapter 5: Lipid Structure and Function",
+        "sections": [
+          "5.1 Structural Lipids",
+          "5.2 Signaling Lipids",
+          "5.3 Energy Storage"
+        ],
+        "pdf": "books/biochemistry/05-chapter-5-lipid-structure-and-function.pdf",
+        "pages": 32,
+        "bytes": 3715163,
+        "text_chars": 52382
+      },
+      {
+        "key": "chapter06",
+        "number": 6,
+        "title": "Chapter 6: DNA and Biotechnology",
+        "sections": [
+          "6.1 DNA Structure",
+          "6.2 Eukaryotic Chromosome Organization",
+          "6.3 DNA Replication",
+          "6.4 DNA Repair",
+          "6.5 Recombinant Biotechnology"
+        ],
+        "pdf": "books/biochemistry/06-chapter-6-dna-and-biotechnology.pdf",
+        "pages": 73,
+        "bytes": 9169414,
+        "text_chars": 106675
+      },
+      {
+        "key": "chapter07",
+        "number": 7,
+        "title": "Chapter 7: RNA and the Genetic Code",
+        "sections": [
+          "7.1 The Genetic Code",
+          "7.2 Transcription",
+          "7.3 Translation",
+          "7.4 Control of Gene expression in Prokaryotes",
+          "7.5 Control of Gene Expression in Eukaryotes"
+        ],
+        "pdf": "books/biochemistry/07-chapter-7-rna-and-the-genetic-code.pdf",
+        "pages": 50,
+        "bytes": 6788013,
+        "text_chars": 74640
+      },
+      {
+        "key": "chapter08",
+        "number": 8,
+        "title": "Chapter 8: Biological Membranes",
+        "sections": [
+          "8.1 Fluid Mosaic Model",
+          "8.2 Membrane Components",
+          "8.3 Membrane Transport",
+          "8.4 Specialized Membranes"
+        ],
+        "pdf": "books/biochemistry/08-chapter-8-biological-membranes.pdf",
+        "pages": 41,
+        "bytes": 7972787,
+        "text_chars": 60647
+      },
+      {
+        "key": "chapter09",
+        "number": 9,
+        "title": "Chapter 9: Carbohydrate Metabolism I: Glycolysis, Glycogen, Gluconeogenesis, and the Pentose Phosphate Pathway",
+        "sections": [
+          "9.1 Glucose Transport",
+          "9.2 Glycolysis",
+          "9.3 Other Monosaccharides",
+          "9.4 Pyruvate Dehydrogenase",
+          "9.5 Glycogenesis and Glycogenolysis",
+          "9.6 Gluconeogenesis",
+          "9.7 The Pentose Phosphate Pathway"
+        ],
+        "pdf": "books/biochemistry/09-chapter-9-carbohydrate-metabolism-i-glycolysis-glycogen-gluconeogenesis-and-the-.pdf",
+        "pages": 55,
+        "bytes": 5539413,
+        "text_chars": 83263
+      },
+      {
+        "key": "chapter10",
+        "number": 10,
+        "title": "Chapter 10: Carbohydrate Metabolism II: Aerobic Respiration",
+        "sections": [
+          "10.1 Acetyl-CoA",
+          "10.2 Reactions of the Citric Acid Cycle",
+          "10.3 The Electron Transport Chain",
+          "10.4 Oxidative Phosphorylation"
+        ],
+        "pdf": "books/biochemistry/10-chapter-10-carbohydrate-metabolism-ii-aerobic-respiration.pdf",
+        "pages": 39,
+        "bytes": 4679201,
+        "text_chars": 66975
+      },
+      {
+        "key": "chapter11",
+        "number": 11,
+        "title": "Chapter 11: Lipid and Amino Acid Metabolism",
+        "sections": [
+          "11.1 Lipid Digestion and Absorption",
+          "11.2 Lipid Mobilization",
+          "11.3 Lipid Transport",
+          "11.4 Cholesterol Metabolism",
+          "11.5 Fatty Acids and Triacylglycerols",
+          "11.6 Ketone Bodies",
+          "11.7 Protein Catabolism"
+        ],
+        "pdf": "books/biochemistry/11-chapter-11-lipid-and-amino-acid-metabolism.pdf",
+        "pages": 38,
+        "bytes": 4746609,
+        "text_chars": 59252
+      },
+      {
+        "key": "chapter12",
+        "number": 12,
+        "title": "Chapter 12: Bioenergetics and Regulation of Metabolism",
+        "sections": [
+          "12.1 Thermodynamics and Bioenergetics",
+          "12.2 The Role of ATP",
+          "12.3 Biological Oxidation and Reduction",
+          "12.4 Metabolic States",
+          "12.5 Hormonal Regulation of Metabolism",
+          "12.6 Tissue-Specific Metabolism",
+          "12.7 Integrative Metabolism"
+        ],
+        "pdf": "books/biochemistry/12-chapter-12-bioenergetics-and-regulation-of-metabolism.pdf",
+        "pages": 49,
+        "bytes": 9279611,
+        "text_chars": 76198
+      },
+      {
+        "key": "glossary",
+        "number": null,
+        "title": "Glossary",
+        "sections": [],
+        "pdf": "books/biochemistry/glossary.pdf",
+        "pages": 28,
+        "bytes": 344615,
+        "text_chars": 52987
+      }
+    ]
+  },
+  {
+    "slug": "general-chemistry",
+    "title": "MCAT General Chemistry Review 2026-2027",
+    "section": "Chemical and Physical Foundations of Biological Systems",
+    "source_epub": "MCAT General Chemistry Review 2026-2027 -- Alexander Stone Macnow (Ed) -- 2025 -- Kaplan Test Prep -- 3ef266eab485feb5cee3002246759f5c -- Anna\u2019s Archive.epub",
+    "chapters": [
+      {
+        "key": "chapter01",
+        "number": 1,
+        "title": "Chapter 1: Atomic Structure",
+        "sections": [
+          "1.1 Subatomic Particles",
+          "1.2 Atomic Mass vs. Atomic Weight",
+          "1.3 Rutherford, Planck, and Bohr",
+          "1.4 Quantum Mechanical Model of Atoms"
+        ],
+        "pdf": "books/general-chemistry/01-chapter-1-atomic-structure.pdf",
+        "pages": 48,
+        "bytes": 5049863,
+        "text_chars": 72800
+      },
+      {
+        "key": "chapter02",
+        "number": 2,
+        "title": "Chapter 2: The Periodic Table",
+        "sections": [
+          "2.1 The Periodic Table",
+          "2.2 Types of Elements",
+          "2.3 Periodic Properties of the Elements",
+          "2.4 The Chemistry of Groups"
+        ],
+        "pdf": "books/general-chemistry/02-chapter-2-the-periodic-table.pdf",
+        "pages": 39,
+        "bytes": 10334168,
+        "text_chars": 59515
+      },
+      {
+        "key": "chapter03",
+        "number": 3,
+        "title": "Chapter 3: Bonding and Chemical Interactions",
+        "sections": [
+          "3.1 Bonding",
+          "3.2 Ionic Bonds",
+          "3.3 Covalent Bonds",
+          "3.4 Intermolecular Forces"
+        ],
+        "pdf": "books/general-chemistry/03-chapter-3-bonding-and-chemical-interactions.pdf",
+        "pages": 48,
+        "bytes": 3337313,
+        "text_chars": 74103
+      },
+      {
+        "key": "chapter04",
+        "number": 4,
+        "title": "Chapter 4: Compounds and Stoichiometry",
+        "sections": [
+          "4.1 Molecules and Moles",
+          "4.2 Representation of Compounds",
+          "4.3 Types of Chemical Reactions",
+          "4.4 Balancing Chemical Equations",
+          "4.5 Applications of Stoichiometry",
+          "4.6 Ions"
+        ],
+        "pdf": "books/general-chemistry/04-chapter-4-compounds-and-stoichiometry.pdf",
+        "pages": 29,
+        "bytes": 5308581,
+        "text_chars": 75477
+      },
+      {
+        "key": "chapter05",
+        "number": 5,
+        "title": "Chapter 5: Chemical Kinetics",
+        "sections": [
+          "5.1 Chemical Kinetics",
+          "5.2 Reaction Rates"
+        ],
+        "pdf": "books/general-chemistry/05-chapter-5-chemical-kinetics.pdf",
+        "pages": 35,
+        "bytes": 2279139,
+        "text_chars": 57688
+      },
+      {
+        "key": "chapter06",
+        "number": 6,
+        "title": "Chapter 6: Equilibrium",
+        "sections": [
+          "6.1 Equilibrium",
+          "6.2 Le Ch\u00e2telier\u2019s Principle",
+          "6.3 Kinetic and Thermodynamic Control"
+        ],
+        "pdf": "books/general-chemistry/06-chapter-6-equilibrium.pdf",
+        "pages": 29,
+        "bytes": 1961442,
+        "text_chars": 55439
+      },
+      {
+        "key": "chapter07",
+        "number": 7,
+        "title": "Chapter 7: Thermochemistry",
+        "sections": [
+          "7.1 Systems and Processes",
+          "7.2 States and State Functions",
+          "7.3 Heat",
+          "7.4 Enthalpy",
+          "7.5 Entropy",
+          "7.6 Gibbs Free Energy"
+        ],
+        "pdf": "books/general-chemistry/07-chapter-7-thermochemistry.pdf",
+        "pages": 34,
+        "bytes": 3272689,
+        "text_chars": 90394
+      },
+      {
+        "key": "chapter08",
+        "number": 8,
+        "title": "Chapter 8: The Gas Phase",
+        "sections": [
+          "8.1 The Gas Phase",
+          "8.2 Ideal Gases",
+          "8.3 Kinetic Molecular Theory",
+          "8.4 Real Gases"
+        ],
+        "pdf": "books/general-chemistry/08-chapter-8-the-gas-phase.pdf",
+        "pages": 29,
+        "bytes": 2360074,
+        "text_chars": 67598
+      },
+      {
+        "key": "chapter09",
+        "number": 9,
+        "title": "Chapter 9: Solutions",
+        "sections": [
+          "9.1 Nature of Solutions",
+          "9.2 Concentration",
+          "9.3 Solution Equilibria",
+          "9.4 Colligative Properties"
+        ],
+        "pdf": "books/general-chemistry/09-chapter-9-solutions.pdf",
+        "pages": 30,
+        "bytes": 4925488,
+        "text_chars": 90807
+      },
+      {
+        "key": "chapter10",
+        "number": 10,
+        "title": "Chapter 10: Acids and Bases",
+        "sections": [
+          "10.1 Definitions",
+          "10.2 Properties",
+          "10.3 Polyvalence and Normality",
+          "10.4 Titration and Buffers"
+        ],
+        "pdf": "books/general-chemistry/10-chapter-10-acids-and-bases.pdf",
+        "pages": 33,
+        "bytes": 2417144,
+        "text_chars": 85818
+      },
+      {
+        "key": "chapter11",
+        "number": 11,
+        "title": "Chapter 11: Oxidation\u2014Reduction Reactions",
+        "sections": [
+          "11.1 Oxidation\u2014Reduction Reactions",
+          "11.2 Net Ionic Equations"
+        ],
+        "pdf": "books/general-chemistry/11-chapter-11-oxidation-reduction-reactions.pdf",
+        "pages": 29,
+        "bytes": 1354527,
+        "text_chars": 45839
+      },
+      {
+        "key": "chapter12",
+        "number": 12,
+        "title": "Chapter 12: Electrochemistry",
+        "sections": [
+          "12.1 Electrochemical Cells",
+          "12.2 Cell Potentials",
+          "12.3 Electromotive Force and Thermodynamics"
+        ],
+        "pdf": "books/general-chemistry/12-chapter-12-electrochemistry.pdf",
+        "pages": 39,
+        "bytes": 3425869,
+        "text_chars": 73026
+      },
+      {
+        "key": "glossary",
+        "number": null,
+        "title": "Glossary",
+        "sections": [],
+        "pdf": "books/general-chemistry/glossary.pdf",
+        "pages": 29,
+        "bytes": 416609,
+        "text_chars": 55442
+      }
+    ]
+  },
+  {
+    "slug": "organic-chemistry",
+    "title": "MCAT Organic Chemistry Review 2026-2027",
+    "section": "Chemical and Physical Foundations of Biological Systems",
+    "source_epub": "MCAT Organic Chemistry Review 2026-2027 -- Kaplan Test Prep -- 2025 -- Kaplan Test Prep -- 2a9b7fa764f3068db1e0a88efdc6d2db -- Anna\u2019s Archive.epub",
+    "chapters": [
+      {
+        "key": "chapter01",
+        "number": 1,
+        "title": "Chapter 1: Nomenclature",
+        "sections": [
+          "1.1 IUPAC Naming Conventions",
+          "1.2 Hydrocarbons and Alcohols",
+          "1.3 Aldehydes and Ketones",
+          "1.4 Carboxylic Acids and Derivatives",
+          "1.5 Summary of Functional Groups"
+        ],
+        "pdf": "books/organic-chemistry/01-chapter-1-nomenclature.pdf",
+        "pages": 36,
+        "bytes": 1226837,
+        "text_chars": 45366
+      },
+      {
+        "key": "chapter02",
+        "number": 2,
+        "title": "Chapter 2: Isomers",
+        "sections": [
+          "2.1 Structural Isomers",
+          "2.2 Stereoisomers",
+          "2.3 Relative and Absolute Configurations"
+        ],
+        "pdf": "books/organic-chemistry/02-chapter-2-isomers.pdf",
+        "pages": 38,
+        "bytes": 2362197,
+        "text_chars": 50422
+      },
+      {
+        "key": "chapter03",
+        "number": 3,
+        "title": "Chapter 3: Bonding",
+        "sections": [
+          "3.1 Atomic Orbitals and Quantum Numbers",
+          "3.2 Molecular Orbitals",
+          "3.3 Hybridization"
+        ],
+        "pdf": "books/organic-chemistry/03-chapter-3-bonding.pdf",
+        "pages": 21,
+        "bytes": 1911285,
+        "text_chars": 30522
+      },
+      {
+        "key": "chapter04",
+        "number": 4,
+        "title": "Chapter 4: Analyzing Organic Reactions",
+        "sections": [
+          "4.1 Acids and Bases",
+          "4.2 Nucleophiles, Electrophiles, and Leaving Groups",
+          "4.3 Oxidation\u2013Reduction Reactions",
+          "4.4 Chemoselectivity",
+          "4.5 Steps to Problem Solving"
+        ],
+        "pdf": "books/organic-chemistry/04-chapter-4-analyzing-organic-reactions.pdf",
+        "pages": 41,
+        "bytes": 1800972,
+        "text_chars": 62367
+      },
+      {
+        "key": "chapter05",
+        "number": 5,
+        "title": "Chapter 5: Alcohols",
+        "sections": [
+          "5.1 Description and Properties",
+          "5.2 Reactions of Alcohols",
+          "5.3 Reactions of Phenols"
+        ],
+        "pdf": "books/organic-chemistry/05-chapter-5-alcohols.pdf",
+        "pages": 26,
+        "bytes": 863709,
+        "text_chars": 34231
+      },
+      {
+        "key": "chapter06",
+        "number": 6,
+        "title": "Chapter 6: Aldehydes And Ketones I: Electrophilicity And Oxidation\u2013Reduction",
+        "sections": [
+          "6.1 Description and Properties",
+          "6.2 Nucleophilic Addition Reactions",
+          "6.3 Oxidation\u2013Reduction Reactions"
+        ],
+        "pdf": "books/organic-chemistry/06-chapter-6-aldehydes-and-ketones-i-electrophilicity-and-oxidation-reduction.pdf",
+        "pages": 28,
+        "bytes": 922490,
+        "text_chars": 31531
+      },
+      {
+        "key": "chapter07",
+        "number": 7,
+        "title": "Chapter 7: Aldehydes And Ketones II: Enolates",
+        "sections": [
+          "7.1 General Principles",
+          "7.2 Enolate Chemistry",
+          "7.3 Aldol Condensation"
+        ],
+        "pdf": "books/organic-chemistry/07-chapter-7-aldehydes-and-ketones-ii-enolates.pdf",
+        "pages": 24,
+        "bytes": 815510,
+        "text_chars": 31563
+      },
+      {
+        "key": "chapter08",
+        "number": 8,
+        "title": "Chapter 8: Carboxylic Acids",
+        "sections": [
+          "8.1 Description and Properties",
+          "8.2 Reactions of Carboxylic Acids"
+        ],
+        "pdf": "books/organic-chemistry/08-chapter-8-carboxylic-acids.pdf",
+        "pages": 26,
+        "bytes": 1008752,
+        "text_chars": 35463
+      },
+      {
+        "key": "chapter09",
+        "number": 9,
+        "title": "Chapter 9: Carboxylic Acid Derivatives",
+        "sections": [
+          "9.1 Amides, Esters, and Anhydrides",
+          "9.2 Reactivity Principles",
+          "9.3 Nucleophilic Acyl Substitution Reactions"
+        ],
+        "pdf": "books/organic-chemistry/09-chapter-9-carboxylic-acid-derivatives.pdf",
+        "pages": 30,
+        "bytes": 1120047,
+        "text_chars": 36296
+      },
+      {
+        "key": "chapter10",
+        "number": 10,
+        "title": "Chapter 10: Nitrogen- and Phosphorus-Containing Compounds",
+        "sections": [
+          "10.1 Amino Acids, Peptides, and Proteins",
+          "10.2 Synthesis of \u03b1-Amino Acids",
+          "10.3 Phosphorus-Containing Compounds"
+        ],
+        "pdf": "books/organic-chemistry/10-chapter-10-nitrogen-and-phosphorus-containing-compounds.pdf",
+        "pages": 23,
+        "bytes": 941438,
+        "text_chars": 31621
+      },
+      {
+        "key": "chapter11",
+        "number": 11,
+        "title": "Chapter 11: Spectroscopy",
+        "sections": [
+          "11.1 Infrared Spectroscopy",
+          "11.2 Ultraviolet Spectroscopy",
+          "11.3 Nuclear Magnetic Resonance Spectroscopy"
+        ],
+        "pdf": "books/organic-chemistry/11-chapter-11-spectroscopy.pdf",
+        "pages": 26,
+        "bytes": 1180497,
+        "text_chars": 42565
+      },
+      {
+        "key": "chapter12",
+        "number": 12,
+        "title": "Chapter 12: Separations and Purifications",
+        "sections": [
+          "12.1 Solubility-Based Methods",
+          "12.2 Distillation",
+          "12.3 Chromatography"
+        ],
+        "pdf": "books/organic-chemistry/12-chapter-12-separations-and-purifications.pdf",
+        "pages": 30,
+        "bytes": 946768,
+        "text_chars": 47961
+      },
+      {
+        "key": "glossary",
+        "number": null,
+        "title": "Glossary",
+        "sections": [],
+        "pdf": "books/organic-chemistry/glossary.pdf",
+        "pages": 14,
+        "bytes": 271556,
+        "text_chars": 24915
+      }
+    ]
+  },
+  {
+    "slug": "physics-and-math",
+    "title": "MCAT Physics and Math Review 2026-2027",
+    "section": "Chemical and Physical Foundations of Biological Systems",
+    "source_epub": "MCAT Physics and Math Review 2026-2027 -- Alexander Stone Macnow (Ed) -- 2025 -- Kaplan Test Prep -- b1dbe0a8133ebcd33c6b4893159bbe9d -- Anna\u2019s Archive.epub",
+    "chapters": [
+      {
+        "key": "chapter01",
+        "number": 1,
+        "title": "Chapter 1: Kinematics and Dynamics",
+        "sections": [
+          "1.1 Units",
+          "1.2 Vectors and Scalars",
+          "1.3 Displacement and Velocity",
+          "1.4 Forces and Acceleration",
+          "1.5 Newton\u2019s Laws",
+          "1.6 Motion with Constant Acceleration",
+          "1.7 Mechanical Equilibrium"
+        ],
+        "pdf": "books/physics-and-math/01-chapter-1-kinematics-and-dynamics.pdf",
+        "pages": 35,
+        "bytes": 9501130,
+        "text_chars": 82620
+      },
+      {
+        "key": "chapter02",
+        "number": 2,
+        "title": "Chapter 2: Work and Energy",
+        "sections": [
+          "2.1 Energy",
+          "2.2 Work",
+          "2.3 Mechanical Advantage"
+        ],
+        "pdf": "books/physics-and-math/02-chapter-2-work-and-energy.pdf",
+        "pages": 38,
+        "bytes": 8222966,
+        "text_chars": 59373
+      },
+      {
+        "key": "chapter03",
+        "number": 3,
+        "title": "Chapter 3: Thermodynamics",
+        "sections": [
+          "3.1 Zeroth Law of Thermodynamics",
+          "3.2 Systems",
+          "3.3 First Law of Thermodynamics",
+          "3.4 Second Law of Thermodynamics and Entropy"
+        ],
+        "pdf": "books/physics-and-math/03-chapter-3-thermodynamics.pdf",
+        "pages": 39,
+        "bytes": 3638636,
+        "text_chars": 64506
+      },
+      {
+        "key": "chapter04",
+        "number": 4,
+        "title": "Chapter 4: Fluids",
+        "sections": [
+          "4.1 Characteristics of Fluids and Solids",
+          "4.2 Hydrostatics",
+          "4.3 Fluid Dynamics",
+          "4.4 Fluids in Physiology"
+        ],
+        "pdf": "books/physics-and-math/04-chapter-4-fluids.pdf",
+        "pages": 37,
+        "bytes": 5091196,
+        "text_chars": 71389
+      },
+      {
+        "key": "chapter05",
+        "number": 5,
+        "title": "Chapter 5: Electrostatics and Magnetism",
+        "sections": [
+          "5.1 Charges",
+          "5.2 Coulomb\u2019s Law",
+          "5.3 Electric Potential Energy",
+          "5.4 Electric Potential",
+          "5.5 Special Cases in Electrostatics",
+          "5.6 Magnetism"
+        ],
+        "pdf": "books/physics-and-math/05-chapter-5-electrostatics-and-magnetism.pdf",
+        "pages": 26,
+        "bytes": 3905487,
+        "text_chars": 74403
+      },
+      {
+        "key": "chapter06",
+        "number": 6,
+        "title": "Chapter 6: Circuits",
+        "sections": [
+          "6.1 Current",
+          "6.2 Resistance",
+          "6.3 Capacitance and Capacitors",
+          "6.4 Meters"
+        ],
+        "pdf": "books/physics-and-math/06-chapter-6-circuits.pdf",
+        "pages": 43,
+        "bytes": 5183388,
+        "text_chars": 67707
+      },
+      {
+        "key": "chapter07",
+        "number": 7,
+        "title": "Chapter 7: Waves and Sound",
+        "sections": [
+          "7.1 General Wave Characteristics",
+          "7.2 Sound"
+        ],
+        "pdf": "books/physics-and-math/07-chapter-7-waves-and-sound.pdf",
+        "pages": 41,
+        "bytes": 5196804,
+        "text_chars": 71010
+      },
+      {
+        "key": "chapter08",
+        "number": 8,
+        "title": "Chapter 8: Light and Optics",
+        "sections": [
+          "8.1 Electromagnetic Spectrum",
+          "8.2 Geometrical Optics",
+          "8.3 Diffraction",
+          "8.4 Polarization"
+        ],
+        "pdf": "books/physics-and-math/08-chapter-8-light-and-optics.pdf",
+        "pages": 50,
+        "bytes": 7790123,
+        "text_chars": 72260
+      },
+      {
+        "key": "chapter09",
+        "number": 9,
+        "title": "Chapter 9: Atomic and Nuclear Phenomena",
+        "sections": [
+          "9.1 The Photoelectric Effect",
+          "9.2 Absorption and Emission of Light",
+          "9.3 Nuclear Binding Energy and Mass Defect",
+          "9.4 Nuclear Reactions"
+        ],
+        "pdf": "books/physics-and-math/09-chapter-9-atomic-and-nuclear-phenomena.pdf",
+        "pages": 21,
+        "bytes": 5904148,
+        "text_chars": 53391
+      },
+      {
+        "key": "chapter10",
+        "number": 10,
+        "title": "Chapter 10: Mathematics",
+        "sections": [
+          "10.1 Arithmetic and Significant Figures",
+          "10.2 Exponents and Logarithms",
+          "10.3 Trigonometry",
+          "10.4 Problem-Solving"
+        ],
+        "pdf": "books/physics-and-math/10-chapter-10-mathematics.pdf",
+        "pages": 20,
+        "bytes": 1989266,
+        "text_chars": 53509
+      },
+      {
+        "key": "chapter11",
+        "number": 11,
+        "title": "Chapter 11: Reasoning About the Design and Execution of Research",
+        "sections": [
+          "11.1 The Scientific Method",
+          "11.2 Basic Science Research",
+          "11.3 Human Subjects Research",
+          "11.4 Ethics",
+          "11.5 Research in the Real World"
+        ],
+        "pdf": "books/physics-and-math/11-chapter-11-reasoning-about-the-design-and-execution-of-research.pdf",
+        "pages": 39,
+        "bytes": 3495869,
+        "text_chars": 76357
+      },
+      {
+        "key": "chapter12",
+        "number": 12,
+        "title": "Chapter 12: Data-Based and Statistical Reasoning",
+        "sections": [
+          "12.1 Measures of Central Tendency",
+          "12.2 Distributions",
+          "12.3 Measures of Distribution",
+          "12.4 Probability",
+          "12.5 Statistical Testing",
+          "12.6 Charts, Graphs, and Tables",
+          "12.7 Applying Data"
+        ],
+        "pdf": "books/physics-and-math/12-chapter-12-data-based-and-statistical-reasoning.pdf",
+        "pages": 46,
+        "bytes": 4630039,
+        "text_chars": 70245
+      },
+      {
+        "key": "glossary",
+        "number": null,
+        "title": "Glossary",
+        "sections": [],
+        "pdf": "books/physics-and-math/glossary.pdf",
+        "pages": 21,
+        "bytes": 272339,
+        "text_chars": 39611
+      }
+    ]
+  },
+  {
+    "slug": "behavioral-sciences",
+    "title": "MCAT Behavioral Sciences Review 2026-2027",
+    "section": "Psychological, Social, and Biological Foundations of Behavior",
+    "source_epub": "MCAT Behavioral Sciences Review 2026-2027 -- Alexander Stone Macnow (Ed) -- 2025 -- Kaplan Test Prep -- cb2ba481fac1c453f5c7d265181c3b66 -- Anna\u2019s Archive.epub",
+    "chapters": [
+      {
+        "key": "chapter01",
+        "number": 1,
+        "title": "CHAPTER 1: BIOLOGY AND BEHAVIOR",
+        "sections": [
+          "1.1 A Brief History of Neuropsychology",
+          "1.2 Organization of the Human Nervous System",
+          "1.3 Organization of the Brain",
+          "1.4 Parts of the Forebrain",
+          "1.5 Influences on Behavior",
+          "1.6 Development"
+        ],
+        "pdf": "books/behavioral-sciences/01-chapter-1-biology-and-behavior.pdf",
+        "pages": 61,
+        "bytes": 9133770,
+        "text_chars": 101855
+      },
+      {
+        "key": "chapter02",
+        "number": 2,
+        "title": "CHAPTER 2: SENSATION AND PERCEPTION",
+        "sections": [
+          "2.1 Sensation vs. Perception",
+          "2.2 Vision",
+          "2.3 Hearing and Vestibular Sense",
+          "2.4 Other Senses",
+          "2.5 Object Recognition"
+        ],
+        "pdf": "books/behavioral-sciences/02-chapter-2-sensation-and-perception.pdf",
+        "pages": 50,
+        "bytes": 5680068,
+        "text_chars": 91269
+      },
+      {
+        "key": "chapter03",
+        "number": 3,
+        "title": "CHAPTER 3: LEARNING AND MEMORY",
+        "sections": [
+          "3.1 Learning",
+          "3.2 Memory",
+          "3.3 Neurobiology of Learning and Memory"
+        ],
+        "pdf": "books/behavioral-sciences/03-chapter-3-learning-and-memory.pdf",
+        "pages": 45,
+        "bytes": 9355479,
+        "text_chars": 83606
+      },
+      {
+        "key": "chapter04",
+        "number": 4,
+        "title": "CHAPTER 4: COGNITION, CONSCIOUSNESS, AND LANGUAGE",
+        "sections": [
+          "4.1 Cognition",
+          "4.2 Problem Solving and Decision Making",
+          "4.3 Consciousness",
+          "4.4 Consciousness-Altering Drugs",
+          "4.5 Attention",
+          "4.6 Language"
+        ],
+        "pdf": "books/behavioral-sciences/04-chapter-4-cognition-consciousness-and-language.pdf",
+        "pages": 63,
+        "bytes": 17853595,
+        "text_chars": 111704
+      },
+      {
+        "key": "chapter05",
+        "number": 5,
+        "title": "CHAPTER 5: MOTIVATION, EMOTION, AND STRESS",
+        "sections": [
+          "5.1 Motivation",
+          "5.2 Emotion",
+          "5.3 Stress"
+        ],
+        "pdf": "books/behavioral-sciences/05-chapter-5-motivation-emotion-and-stress.pdf",
+        "pages": 45,
+        "bytes": 4897252,
+        "text_chars": 72229
+      },
+      {
+        "key": "chapter06",
+        "number": 6,
+        "title": "CHAPTER 6: IDENTITY AND PERSONALITY",
+        "sections": [
+          "6.1 Self-Concept and Identity",
+          "6.2 Formation of Identity",
+          "6.3 Personality"
+        ],
+        "pdf": "books/behavioral-sciences/06-chapter-6-identity-and-personality.pdf",
+        "pages": 48,
+        "bytes": 10631105,
+        "text_chars": 93985
+      },
+      {
+        "key": "chapter07",
+        "number": 7,
+        "title": "CHAPTER 7: PSYCHOLOGICAL DISORDERS",
+        "sections": [
+          "7.1 Understanding Psychological Disorders",
+          "7.2 Types of Psychological Disorders",
+          "7.3 Biological Basis of Nervous System Disorders"
+        ],
+        "pdf": "books/behavioral-sciences/07-chapter-7-psychological-disorders.pdf",
+        "pages": 51,
+        "bytes": 13772631,
+        "text_chars": 97092
+      },
+      {
+        "key": "chapter08",
+        "number": 8,
+        "title": "CHAPTER 8: SOCIAL PROCESSES, ATTITUDES, AND BEHAVIOR",
+        "sections": [
+          "8.1 Group Psychology",
+          "8.2 Socialization",
+          "8.3 Attitudes and Behavior"
+        ],
+        "pdf": "books/behavioral-sciences/08-chapter-8-social-processes-attitudes-and-behavior.pdf",
+        "pages": 42,
+        "bytes": 17913292,
+        "text_chars": 77028
+      },
+      {
+        "key": "chapter09",
+        "number": 9,
+        "title": "CHAPTER 9: SOCIAL INTERACTION",
+        "sections": [
+          "9.1 Elements of Social Interaction",
+          "9.2 Self-Presentation and Interacting with Others"
+        ],
+        "pdf": "books/behavioral-sciences/09-chapter-9-social-interaction.pdf",
+        "pages": 33,
+        "bytes": 9392553,
+        "text_chars": 55793
+      },
+      {
+        "key": "chapter10",
+        "number": 10,
+        "title": "CHAPTER 10: SOCIAL THINKING",
+        "sections": [
+          "10.1 Social Behavior",
+          "10.2 Social Perception and Behavior",
+          "10.3 Stereotypes, Prejudice, and Discrimination"
+        ],
+        "pdf": "books/behavioral-sciences/10-chapter-10-social-thinking.pdf",
+        "pages": 42,
+        "bytes": 12251205,
+        "text_chars": 79187
+      },
+      {
+        "key": "chapter11",
+        "number": 11,
+        "title": "CHAPTER 11: SOCIAL STRUCTURE AND DEMOGRAPHICS",
+        "sections": [
+          "11.1 Sociology: Theories and Institutions",
+          "11.2 Culture",
+          "11.3 Demographics"
+        ],
+        "pdf": "books/behavioral-sciences/11-chapter-11-social-structure-and-demographics.pdf",
+        "pages": 50,
+        "bytes": 18218260,
+        "text_chars": 100528
+      },
+      {
+        "key": "chapter12",
+        "number": 12,
+        "title": "CHAPTER 12: SOCIAL STRATIFICATION",
+        "sections": [
+          "12.1 Social Class",
+          "12.2 Epidemiology and Disparities"
+        ],
+        "pdf": "books/behavioral-sciences/12-chapter-12-social-stratification.pdf",
+        "pages": 37,
+        "bytes": 10004531,
+        "text_chars": 69194
+      },
+      {
+        "key": "glossary",
+        "number": null,
+        "title": "GLOSSARY",
+        "sections": [],
+        "pdf": "books/behavioral-sciences/glossary.pdf",
+        "pages": 43,
+        "bytes": 399614,
+        "text_chars": 82599
+      }
+    ]
+  },
+  {
+    "slug": "cars",
+    "title": "MCAT Critical Analysis and Reasoning Skills Review 2026-2027",
+    "section": "Critical Analysis and Reasoning Skills",
+    "source_epub": "MCAT Critical Analysis and Reasoning Skills Review 2026-2027 -- Kaplan Test Prep -- 2025 -- Kaplan Test Prep -- 6b262672bb96023d092ddbc82515f36e -- Anna\u2019s Archive (1).epub",
+    "chapters": [
+      {
+        "key": "chapter01",
+        "number": 1,
+        "title": "CHAPTER 1: ABOUT CARS",
+        "sections": [
+          "1.1 The CARS Section",
+          "1.2 Passages",
+          "1.3 Question Categories"
+        ],
+        "pdf": "books/cars/01-chapter-1-about-cars.pdf",
+        "pages": 6,
+        "bytes": 1946877,
+        "text_chars": 10782
+      },
+      {
+        "key": "chapter02",
+        "number": 2,
+        "title": "CHAPTER 2: USING YOUR TEST DAY TOOLS",
+        "sections": [
+          "2.1 Test Day Tools",
+          "2.2 Navigation Tools",
+          "2.3 Interface Tools"
+        ],
+        "pdf": "books/cars/02-chapter-2-using-your-test-day-tools.pdf",
+        "pages": 14,
+        "bytes": 6844396,
+        "text_chars": 23891
+      },
+      {
+        "key": "chapter03",
+        "number": 3,
+        "title": "CHAPTER 3: RHETORIC AND ARGUMENTS",
+        "sections": [
+          "3.1 Key Components of Rhetoric",
+          "3.2 Key Components of Arguments",
+          "3.3 Analyzing Passages with Rhetoric and Arguments"
+        ],
+        "pdf": "books/cars/03-chapter-3-rhetoric-and-arguments.pdf",
+        "pages": 26,
+        "bytes": 2087188,
+        "text_chars": 60557
+      },
+      {
+        "key": "chapter04",
+        "number": 4,
+        "title": "CHAPTER 4: PREVIEWING THE PASSAGE",
+        "sections": [
+          "4.1 Timing in the CARS Section",
+          "4.2 Previewing CARS Passages",
+          "4.3 Determining Passage Order"
+        ],
+        "pdf": "books/cars/04-chapter-4-previewing-the-passage.pdf",
+        "pages": 17,
+        "bytes": 2268327,
+        "text_chars": 32922
+      },
+      {
+        "key": "chapter05",
+        "number": 5,
+        "title": "CHAPTER 5: READING THE PASSAGE",
+        "sections": [
+          "5.1 Reading Strategically with Keywords",
+          "5.2 Relation Keywords",
+          "5.3 Logic Keywords",
+          "5.4 Author Keywords"
+        ],
+        "pdf": "books/cars/05-chapter-5-reading-the-passage.pdf",
+        "pages": 21,
+        "bytes": 2227607,
+        "text_chars": 44638
+      },
+      {
+        "key": "chapter06",
+        "number": 6,
+        "title": "CHAPTER 6: DISTILLING PASSAGE INFORMATION",
+        "sections": [
+          "6.1 Choosing Your Approach",
+          "6.2 Highlighting the Passage",
+          "6.3 Outlining the Passage",
+          "6.4 Interrogating the Passage"
+        ],
+        "pdf": "books/cars/06-chapter-6-distilling-passage-information.pdf",
+        "pages": 44,
+        "bytes": 2254764,
+        "text_chars": 101117
+      },
+      {
+        "key": "chapter07",
+        "number": 7,
+        "title": "CHAPTER 7: APPLYING THE KAPLAN PASSAGE STRATEGY",
+        "sections": [
+          "7.1 The Kaplan Passage Method",
+          "7.2 Humanities Passages",
+          "7.3 Social Sciences Passages"
+        ],
+        "pdf": "books/cars/07-chapter-7-applying-the-kaplan-passage-strategy.pdf",
+        "pages": 45,
+        "bytes": 2354170,
+        "text_chars": 101327
+      },
+      {
+        "key": "chapter08",
+        "number": 8,
+        "title": "CHAPTER 8: QUESTION AND ANSWER STRATEGY",
+        "sections": [
+          "8.1 The Kaplan Method for CARS Questions",
+          "8.2 Wrong Answer Pathologies",
+          "8.3 Signs of a Healthy Answer"
+        ],
+        "pdf": "books/cars/08-chapter-8-question-and-answer-strategy.pdf",
+        "pages": 34,
+        "bytes": 2285085,
+        "text_chars": 72705
+      },
+      {
+        "key": "chapter09",
+        "number": 9,
+        "title": "CHAPTER 9: QUESTION TYPES I: FOUNDATIONS OF COMPREHENSION QUESTIONS",
+        "sections": [
+          "9.1 Main Idea Questions",
+          "9.2 Detail Questions",
+          "9.3 Inference Questions",
+          "9.4 Definition-in-Context Questions"
+        ],
+        "pdf": "books/cars/09-chapter-9-question-types-i-foundations-of-comprehension-questions.pdf",
+        "pages": 36,
+        "bytes": 2258429,
+        "text_chars": 79560
+      },
+      {
+        "key": "chapter10",
+        "number": 10,
+        "title": "CHAPTER 10: QUESTION TYPES II: REASONING WITHIN THE TEXT QUESTIONS",
+        "sections": [
+          "10.1 Function Questions",
+          "10.2 Strengthen\u2013Weaken (Within the Passage) Questions",
+          "10.3 Other Reasoning Within the Text Questions"
+        ],
+        "pdf": "books/cars/10-chapter-10-question-types-ii-reasoning-within-the-text-questions.pdf",
+        "pages": 28,
+        "bytes": 2177505,
+        "text_chars": 59307
+      },
+      {
+        "key": "chapter11",
+        "number": 11,
+        "title": "CHAPTER 11: QUESTION TYPES III: REASONING BEYOND THE TEXT QUESTIONS",
+        "sections": [
+          "11.1 Apply Questions",
+          "11.2 Strengthen\u2013Weaken (Beyond the Passage) Questions",
+          "11.3 Other Reasoning Beyond the Text Questions"
+        ],
+        "pdf": "books/cars/11-chapter-11-question-types-iii-reasoning-beyond-the-text-questions.pdf",
+        "pages": 35,
+        "bytes": 2224128,
+        "text_chars": 75748
+      },
+      {
+        "key": "chapter12",
+        "number": 12,
+        "title": "CHAPTER 12: EFFECTIVE REVIEW OF CARS",
+        "sections": [
+          "12.1 Learning from Your Mistakes",
+          "12.2 Thinking Like the Testmaker: Post-Phrasing",
+          "12.3 Improving Your Timing",
+          "12.4 Building Endurance",
+          "12.5 Enhancing Your Vocabulary"
+        ],
+        "pdf": "books/cars/12-chapter-12-effective-review-of-cars.pdf",
+        "pages": 18,
+        "bytes": 2009995,
+        "text_chars": 39442
+      },
+      {
+        "key": "glossary",
+        "number": null,
+        "title": "Glossary",
+        "sections": [],
+        "pdf": "books/cars/glossary.pdf",
+        "pages": 4,
+        "bytes": 255761,
+        "text_chars": 9517
+      }
+    ]
+  }
+]

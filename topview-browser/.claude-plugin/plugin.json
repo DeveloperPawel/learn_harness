@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
+  "name": "topview-browser",
+  "displayName": "Topview",
+  "version": "1.1.15",
+  "description": "Make product video ads, creator-style videos, product photos, talking avatars, music and voice-overs, longer videos and short dramas, and research TikTok Shop, Amazon and Shopee.",
+  "author": {
+    "name": "Topview"
+  },
+  "repository": "https://github.com/topviewai/plugins",
+  "homepage": "https://www.topview.ai",
+  "keywords": [
+    "topview",
+    "topviewai",
+    "canvas",
+    "marketing",
+    "ecommerce",
+    "browser",
+    "mcp",
+    "video-ads",
+    "product-photos",
+    "short-drama"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.claude.json"
+}

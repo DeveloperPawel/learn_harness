@@ -1,0 +1,11 @@
+.build/
+learnharness-data/
+.venv-anki/
+.venv-reach/
+.venv-pipecat/
+.DS_Store
+**/__pycache__/
+MCAT
+.env
+.env.local
+.env*.local

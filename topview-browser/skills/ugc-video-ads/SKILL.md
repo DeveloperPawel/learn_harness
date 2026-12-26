@@ -1,0 +1,71 @@
+---
+name: ugc-video-ads
+description: Make creator-style video ads where a person shows and talks about the product. Use for "make a UGC ad for my serum", AI creators, unboxings, reviews and try-ons. Not for product-led ads (use product-video-ads), one presenter reading a script (use talking-avatar-video) or real creators (use find-influencers).
+---
+
+# UGC video ads
+
+Follow [interactive cards](references/interactive-cards.md) before writing the script. Offer templates only for an open direction. Keep a supplied script or treatment. For a direct clip with ready inputs skip the brief and hero-frame creation and go to step 6 after checking facts and references.
+
+Deliver a believable phone-style ad: one person, one real place, the user's real product, and complete spoken lines. What the user asks for outranks the defaults in this skill.
+
+When the Topview tool accepts attribution, include `topviewSkill: "ugc-video-ads"` at the top level of the tool arguments for usage statistics.
+
+## Keep the conversation short
+
+The conversation holds a few sentences and pictures. The work is shown in Topview beside it ([where things are shown](references/workspace-view.md)):
+
+- When this app can show web pages beside the conversation, such as an in-app browser, open the project there, visible to the user, as soon as it exists and before you reply: a Canvas once created, a Board after the first submission (`boardUrl`). Keep it open and load later addresses into the same tab.
+- Embed every picture the user should look at as a Markdown image in the reply, never only as a link.
+- Long text, such as a full script or a scene list, goes onto the Canvas when there is one.
+
+## Send elsewhere
+
+- No person on camera: `$product-video-ads`
+- Several versions of one ad: `$ad-hook-variants`
+- Not sure what the ad should say, or several directions: `$ad-angles`
+- Finding real people to work with: `$find-influencers`
+- Copying a reference ad or swapping the presenter in existing footage: `$video-remake` before choosing a template.
+- One presenter reading a long script to camera from a photo, without scenes: `$talking-avatar-video`
+
+## Pick the format
+
+| Format | Shape | Suits |
+|-|-|-|
+| Problem, then fix | Annoyance, product in use, visible result | Home, beauty, tools |
+| First look | Opening the parcel, details, first use | Gadgets, gifts, fashion |
+| Daily routine | Product inside a normal habit | Skincare, food, fitness |
+| Honest comparison | Old way and new way, one above the other in 9:16 | Products with a visible difference |
+| Answering a question | Reads one doubt, shows the answer | Higher-priced or unfamiliar products |
+
+The beats of each format at about 15, 30 and 45 seconds, and what each one has to show, are in [ad formats](references/ad-formats.md).
+
+## Steps
+
+1. **Collect** the product photo ([media inputs](references/media-inputs.md)), the audience, the spoken language, the claims that can be supported, and the [product facts](references/product-facts.md) that will show on camera, such as its size in the hand, whether it is open or closed, and how it is used or worn. Ask who the presenter should be only if it matters; otherwise propose one that fits the buyer.
+2. **Write the script** with [ad script craft](references/ad-script-craft.md) and [lines a person would say](references/creator-script.md), which has a worked example. Start from the situation in which this person would bring the product up, choose the first line as that file says, and build one thought through the ad: each line follows from the one before. Use everyday words, short lines and one idea, without piling on fillers such as "honestly" or "you guys". Show the product within the first three seconds. Write every line in full, with tone and gesture. By default the ad ends on the person recommending the product with it in hand, without an added logo end card.
+3. **Choose where to make it** with [module routing](references/module-routing.md).
+4. **Review a multi-part production once** in a concise creative brief with the timed script. Wait for creative approval. Keep [generation approval](references/cost-and-approval.md) separate.
+5. **Approve the hero frame before the video** ("Hero frame" in ad script craft). Here it is one still of the presenter holding or using the product, with the original product photo as the reference. Check the face, hands, product scale and label. This still costs less to redo than a video. When the same presenter will appear in several ads, design the person first with `avatar_design`, and for clothes use the try-on function ([Board functions](references/board-functions.md)).
+   - Say who films: the person at arm's length, a helper, or a phone propped up, and which hand holds the product. If the action needs both hands, prop the phone. Do not write "selfie" in a prompt; it tends to put a phone in the picture.
+   - The look by default: handheld framing, window light and a lamp, a little real clutter, the product slightly off centre, in the place where it is really used. Everyday clothes, skin with its texture, eyes on the lens.
+   - In a still that starts a speaking clip, the mouth is closed and the label faces the camera.
+6. **Make the video.** Write the performance as actions, such as "holds the bottle up to the lens, glances down at it, then back at the camera", and the sound as the voice a phone records in that room.
+   - One clip from an approved existing frame: [Board production](references/board-production.md), `image_to_video` from the approved still, choosing a model whose live options support speech. If none does, or the user needs a particular voice, make the clip first and add the speech with the lip-sync function in Board functions. Its quote is a second cost, so name it in the plan. Before quoting lip sync, look at the clip: one face per shot, facing the camera, mouth not covered, no line running across a cut, no loud music under the voice. If one of these fails, say so in the plan.
+   - Longer than about 15 seconds: when one generation of an offered model covers the whole ad, make it as one clip with [long clips](references/long-clips.md). One person in one place is what a long generation does best: one face and one voice, with nothing to join.
+   - Linked keyframe and video production or joined clips: [Canvas production](references/canvas-production.md), with the approved still and product photo attached to every clip and the same voice description in each.
+7. **Check and deliver.** Every line complete, lips and speaker match, hands natural, product unchanged; the brand name, the price and the numbers are said correctly. A studio look is a fault; slight overexposure, a colour cast, or the still frame of a propped phone is not. If only the speech is wrong, offer lip sync on the finished Board clip before a full redo. Report faults, the one figure that will judge the ad once it runs (three-second rate for the opening, hold rate for the middle, click rate for the close), and one next step. When the ad belongs to a set, name it as in the [ad record](references/ad-record.md).
+
+## When the user continues
+
+The next message often belongs to another skill. Open that skill before answering, even if a few lines seem enough, and give everything its first reply asks for.
+
+| The user then wants | Open |
+|-|-|
+| More openings or versions | `$ad-hook-variants` |
+| Other platforms, shapes, covers or subtitles | `$adapt-ads-for-platforms` |
+| A different message or several directions | `$ad-angles` |
+
+## Presenter and honesty
+
+- The presenter is generated: never label them as a real customer or a real review. What they may say about using the product is in [lines a person would say](references/creator-script.md).
