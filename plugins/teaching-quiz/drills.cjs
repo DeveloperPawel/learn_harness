@@ -36,6 +36,13 @@ module.exports = [
         mc('q1', 'Which ion enters the axon during the rising phase of an action potential?', ['K+', 'Na+', 'Cl-', 'Ca2+ only'], 1, 'Voltage-gated sodium channels open and Na+ rushes in.'),
         mc('q2', 'What is the gap between two neurons called?', ['Node of Ranvier', 'Synapse', 'Dendrite', 'Myelin sheath'], 1, 'Neurons communicate across a synapse.'),
         short('q3', 'Which nervous system division includes the brain and spinal cord?', ['central nervous system', 'cns', 'central'], 'The CNS is the brain and spinal cord.'),
+        mc(
+          'q4',
+          'A sensory signal travels along this path. Which structure is the first relay after the receptor?\n\n```diagram\nflowchart LR\n  stimulus[Stimulus] --> receptor[Receptor]\n  receptor --> afferent[Afferent neuron]\n  afferent --> cns[CNS]\n```',
+          ['CNS', 'Afferent neuron', 'Effector', 'Hormone'],
+          1,
+          'The receptor converts the stimulus, then the afferent neuron carries the signal toward the CNS.\n\n```diagram\nflowchart LR\n  stimulus[Stimulus] --> receptor[Receptor]\n  receptor --> afferent[Afferent neuron]\n  afferent --> cns[CNS]\n```',
+        ),
       ]),
       topic('biology-endocrine', 'The Endocrine System', [
         mc('q1', 'Which gland is often called the master gland?', ['Thyroid', 'Adrenal', 'Pituitary', 'Pineal'], 2, 'The pituitary releases tropic hormones that control other glands.'),

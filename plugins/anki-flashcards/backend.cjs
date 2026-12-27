@@ -8,6 +8,39 @@ const ROOT = '/Users/pawelnawrocki/Documents/mcat';
 const DEFAULT_PYTHON = path.join(ROOT, '.venv-anki/bin/python');
 const DEFAULT_SCRIPT = path.join(ROOT, 'plugins/anki-flashcards/anki_crud.py');
 
+const SIDE_SCHEMA = {
+  oneOf: [
+    { type: 'string', minLength: 1, maxLength: 4000 },
+    {
+      type: 'array',
+      minItems: 1,
+      maxItems: 20,
+      items: {
+        type: 'object',
+        properties: {
+          type: { type: 'string', enum: ['text', 'audio', 'image', 'diagram', 'plot'] },
+          content: { type: 'string', maxLength: 4000 },
+          text: { type: 'string', maxLength: 2000 },
+          language: { type: 'string', enum: ['en', 'es'] },
+          file: { type: 'string', maxLength: 200 },
+          url: { type: 'string', maxLength: 2000 },
+          alt: { type: 'string', maxLength: 200 },
+          source: { type: 'string', maxLength: 4000 },
+          placement: { type: 'string', enum: ['above', 'below', 'left', 'right', 'center'] },
+          align: { type: 'string', enum: ['left', 'center', 'right'] },
+          chart: { type: 'string', enum: ['line', 'bar', 'scatter'] },
+          title: { type: 'string', maxLength: 120 },
+          xlabel: { type: 'string', maxLength: 80 },
+          ylabel: { type: 'string', maxLength: 80 },
+          spec: { type: 'object' },
+          series: { type: 'array' },
+        },
+        additionalProperties: false,
+      },
+    },
+  ],
+};
+
 function fail(message) {
   throw new Error(message);
 }
@@ -83,7 +116,12 @@ function asObject(input) {
 exports.activate = ctx => {
   fs.mkdirSync(ctx.dataDirectory, { recursive: true });
   const config = readConfig(ctx.dataDirectory);
-  const call = (request, signal) => runAnki(config, request, signal || ctx.signal);
+  let queue = Promise.resolve();
+  const call = (request, signal) => {
+    const run = queue.then(() => runAnki(config, request, signal || ctx.signal));
+    queue = run.catch(() => {});
+    return run;
+  };
 
   ctx.handle('status', () => call({ op: 'status' }));
   ctx.handle('list-decks', () => call({ op: 'list_decks' }));
@@ -102,6 +140,10 @@ exports.activate = ctx => {
   ctx.handle('create-note', input => call({ op: 'create_note', ...asObject(input) }));
   ctx.handle('update-note', input => call({ op: 'update_note', ...asObject(input) }));
   ctx.handle('delete-note', input => call({ op: 'delete_note', id: asObject(input).id }));
+  ctx.handle('speak-card-audio', input => call({ op: 'speak_card_audio', ...asObject(input) }));
+  ctx.handle('attach-image', input => call({ op: 'attach_image', ...asObject(input) }));
+  ctx.handle('render-plot', input => call({ op: 'render_plot', spec: asObject(input) }));
+  ctx.handle('get-media', input => call({ op: 'get_media', file: asObject(input).file }));
 
   ctx.registerInstructions({
     agents: ['teacher', 'practice'],
@@ -110,7 +152,13 @@ exports.activate = ctx => {
       'Use them to create, read, update, or delete decks and cards in the local Anki collection.',
       'Create a card only after the learner understands the fact; cards are for later retrieval, not first teaching.',
       'Search before creating a card so you do not duplicate an existing Front.',
-      'Prefer short Basic cards: Front is the cue, Back is the answer.',
+      'Plain Basic cards still work: Front is the cue, Back is the answer.',
+      'For rich cards, pass Front and Back as block lists with text, audio, image, diagram, and plot blocks.',
+      'Place each block above, below, left, right, or center relative to the side text.',
+      'Use Spanish TTS when the card is Spanish or the learner asks to hear Spanish.',
+      'Generate a Topview image when the card needs a picture, then attach that URL with anki_attach_image or an image block url.',
+      'Use a Mermaid diagram for pathways and a plot for numeric graphs.',
+      'Put math in $...$ or $$...$$.',
       'Put cards in a named deck, such as Biology or Study::Biology.',
       'Do not delete decks or cards unless the learner asks.',
     ].join(' '),
@@ -209,7 +257,7 @@ exports.activate = ctx => {
       {
         name: 'anki_get_note',
         label: 'Get Anki note',
-        description: 'Read one Anki note by numeric id, including Front, Back, tags, and deck.',
+        description: 'Read one Anki note by numeric id, including Front, Back, tags, deck, and rich layout.',
         parameters: {
           type: 'object',
           properties: { id: { type: 'integer' } },
@@ -219,15 +267,82 @@ exports.activate = ctx => {
         execute: async (_id, input, signal) => textResult(await call({ op: 'get_note', id: input.id }, signal)),
       },
       {
+        name: 'anki_speak_card_audio',
+        label: 'Speak Anki card audio',
+        description: 'Generate ElevenLabs audio for card text in English or Spanish and save it in the Anki collection. Returns a media filename for an audio block.',
+        parameters: {
+          type: 'object',
+          properties: {
+            text: { type: 'string', minLength: 1, maxLength: 2000 },
+            language: { type: 'string', enum: ['en', 'es'] },
+          },
+          required: ['text'],
+          additionalProperties: false,
+        },
+        execute: async (_id, input, signal) => textResult(await call({
+          op: 'speak_card_audio',
+          text: input.text,
+          language: input.language || 'en',
+        }, signal)),
+      },
+      {
+        name: 'anki_attach_image',
+        label: 'Attach Anki card image',
+        description: 'Download an https image, such as a Topview imageUrl, into the Anki collection. Returns a media filename for an image block.',
+        parameters: {
+          type: 'object',
+          properties: {
+            url: { type: 'string', minLength: 1, maxLength: 2000 },
+          },
+          required: ['url'],
+          additionalProperties: false,
+        },
+        execute: async (_id, input, signal) => textResult(await call({
+          op: 'attach_image',
+          url: input.url,
+        }, signal)),
+      },
+      {
+        name: 'anki_render_plot',
+        label: 'Render Anki card plot',
+        description: 'Render a line, bar, or scatter plot to PNG and save it in the Anki collection. Returns a media filename for a plot block.',
+        parameters: {
+          type: 'object',
+          properties: {
+            chart: { type: 'string', enum: ['line', 'bar', 'scatter'] },
+            title: { type: 'string', maxLength: 120 },
+            xlabel: { type: 'string', maxLength: 80 },
+            ylabel: { type: 'string', maxLength: 80 },
+            series: {
+              type: 'array',
+              minItems: 1,
+              items: {
+                type: 'object',
+                properties: {
+                  name: { type: 'string', maxLength: 80 },
+                  x: { type: 'array' },
+                  y: { type: 'array', items: { type: 'number' } },
+                },
+                required: ['y'],
+                additionalProperties: false,
+              },
+            },
+          },
+          required: ['series'],
+          additionalProperties: false,
+        },
+        execute: async (_id, input, signal) => textResult(await call({ op: 'render_plot', spec: input }, signal)),
+      },
+      {
         name: 'anki_create_note',
         label: 'Create Anki note',
-        description: 'Create a Basic Anki note with Front and Back. Search first to avoid duplicates.',
+        description: 'Create an Anki note. Front and Back may be plain text or rich block lists with audio, images, diagrams, plots, math, and placement. Search first to avoid duplicates.',
         parameters: {
           type: 'object',
           properties: {
             deck: { type: 'string', minLength: 1, maxLength: 200 },
-            front: { type: 'string', minLength: 1, maxLength: 2000 },
-            back: { type: 'string', minLength: 1, maxLength: 4000 },
+            front: SIDE_SCHEMA,
+            back: SIDE_SCHEMA,
             tags: { type: 'array', items: { type: 'string', maxLength: 50 }, maxItems: 20 },
           },
           required: ['front', 'back'],
@@ -244,14 +359,14 @@ exports.activate = ctx => {
       {
         name: 'anki_update_note',
         label: 'Update Anki note',
-        description: 'Update an existing Anki note Front, Back, tags, or deck.',
+        description: 'Update an existing Anki note Front, Back, tags, or deck. Rich cards accept block lists.',
         parameters: {
           type: 'object',
           properties: {
             id: { type: 'integer' },
             deck: { type: 'string', minLength: 1, maxLength: 200 },
-            front: { type: 'string', minLength: 1, maxLength: 2000 },
-            back: { type: 'string', minLength: 1, maxLength: 4000 },
+            front: SIDE_SCHEMA,
+            back: SIDE_SCHEMA,
             tags: { type: 'array', items: { type: 'string', maxLength: 50 }, maxItems: 20 },
           },
           required: ['id'],

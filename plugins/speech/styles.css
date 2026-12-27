@@ -23,3 +23,107 @@
 .speech-speak-toggle[aria-pressed="false"] {
   opacity: 0.7;
 }
+
+.speech-speed-control {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  width: 100%;
+  height: 100%;
+  font-size: 0.7rem;
+}
+
+.speech-speed-control input[type="range"] {
+  flex: 1;
+  min-width: 0;
+}
+
+.speech-read-column {
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+  width: 100%;
+  margin: 0 0 1.25rem;
+}
+
+.speech-read-title {
+  margin: 0;
+  font-weight: 600;
+}
+
+.speech-read-status,
+.speech-read-line {
+  margin: 0;
+}
+
+.speech-read-dock {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.45rem;
+  width: 100%;
+  margin: 0 0 0.45rem;
+  pointer-events: auto;
+}
+
+.speech-read-transport {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.55rem;
+}
+
+.speech-read-skip,
+.speech-read-toggle {
+  font: inherit;
+  color: inherit;
+  border: 1px solid color-mix(in srgb, currentColor 22%, transparent);
+  background: color-mix(in srgb, Canvas 88%, transparent);
+  cursor: pointer;
+}
+
+.speech-read-skip {
+  min-width: 3.1rem;
+  padding: 0.35rem 0.7rem;
+  border-radius: 999px;
+}
+
+.speech-read-toggle {
+  display: grid;
+  place-items: center;
+  width: 2.75rem;
+  height: 2.75rem;
+  border-radius: 999px;
+}
+
+.speech-read-toggle[aria-pressed="true"] {
+  background: color-mix(in srgb, currentColor 12%, Canvas);
+}
+
+.speech-read-glyph {
+  font-size: 0.95rem;
+  line-height: 1;
+}
+
+.speech-read-speed {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.45rem;
+  width: min(16rem, 100%);
+  font-size: 0.8rem;
+}
+
+.speech-read-speed input[type="range"] {
+  flex: 1;
+}
+
+.speech-read-passage {
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+}
+
+.speech-read-line.is-active {
+  font-weight: 600;
+}

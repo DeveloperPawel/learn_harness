@@ -48,9 +48,19 @@
   background: var(--card, #1c1c1c);
 }
 
-.quiz-prompt {
+.quiz-prompt,
+.quiz-rich {
   display: block;
   font-size: 1.02rem;
+}
+
+.quiz-choice .quiz-rich,
+.quiz-choice .lh-diagram {
+  pointer-events: none;
+}
+
+.quiz-choice .lh-diagram-controls {
+  pointer-events: auto;
 }
 
 .quiz-input,
@@ -191,4 +201,51 @@
 
 .drill-player:empty {
   display: none;
+}
+
+.lh-diagram {
+  display: grid;
+  gap: 0.55rem;
+  margin: 0.6rem 0;
+  max-width: 100%;
+}
+
+.lh-diagram-stage {
+  overflow: auto;
+  max-width: 100%;
+}
+
+.lh-diagram-stage svg {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+.lh-diagram-status {
+  margin: 0;
+  color: var(--muted-foreground, #8d8d8d);
+  font-size: 0.85rem;
+}
+
+.lh-diagram-controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+}
+
+.lh-diagram-controls button {
+  appearance: none;
+  border: 1px solid var(--border, #434343);
+  border-radius: 0.45rem;
+  background: var(--accent, #2a2a2a);
+  color: inherit;
+  font: inherit;
+  padding: 0.3rem 0.65rem;
+  cursor: pointer;
+}
+
+.lh-diagram-error {
+  margin: 0;
+  white-space: pre-wrap;
+  font-size: 0.9rem;
 }

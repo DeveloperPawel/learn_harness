@@ -3,9 +3,9 @@
   "id": "anki-flashcards",
   "name": "Anki flashcards",
   "icon": "layers",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "minAppVersion": "0.9.0",
-  "description": "Create, read, update, and delete Anki flashcards from LearnHarness teaching and practice sessions.",
+  "description": "Create, read, update, and delete Anki flashcards from LearnHarness teaching and practice sessions, including audio, images, diagrams, plots, and math.",
   "main": "main.js",
   "backend": "backend.cjs",
   "styles": "styles.css"

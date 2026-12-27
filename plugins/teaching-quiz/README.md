@@ -8,7 +8,7 @@ The teacher places a **Take quiz** button on the teaching page with `quiz_offer`
 
 ## Drills
 
-**Open teaching quiz** lists drills by teaching topic: Biology, Biochemistry, General Chemistry, Organic Chemistry, Physics and Math, Behavioral Sciences, and CARS.
+**Open teaching quiz** lists drills by teaching topic: Biology, Biochemistry, General Chemistry, Organic Chemistry, Physics and Math, Behavioral Sciences, and CARS. A drill prompt or explanation may include an animated `diagram` fence.
 
 ## Question types
 
@@ -16,4 +16,4 @@ The teacher places a **Take quiz** button on the teaching page with `quiz_offer`
 - Short answer
 - Coding responses in Python, C#, Java, and JavaScript
 
-Timed quizzes remain available for teacher-generated checks. Coding answers run with the local language tools on this machine.
+Timed quizzes remain available for teacher-generated checks. Coding answers run with the local language tools on this machine. Prompts, choices, and explanations render markdown, including animated Mermaid diagrams.

@@ -1,3 +1,6 @@
+import { mountMarkdownWithDiagrams } from "../mermaid-diagrams/src/player.js";
+import { hasDiagramFence } from "../mermaid-diagrams/src/split.js";
+
 function el(tag, props = {}, children = []) {
   const node = document.createElement(tag);
   for (const [key, value] of Object.entries(props)) {
@@ -27,6 +30,12 @@ function buttonLabelFromTool(tool) {
 }
 
 export function activate(ctx) {
+  function mountRichText(container, text, signal, className) {
+    const host = el("div", { class: className || "quiz-rich" });
+    container.append(host);
+    return mountMarkdownWithDiagrams(host, text || "", ctx, signal);
+  }
+
   function mountQuizPlayer(container, options) {
     const signal = options.signal;
     const embedded = Boolean(options.embedded);
@@ -46,6 +55,11 @@ export function activate(ctx) {
     let submitting = false;
     let flushCurrent = () => {};
     const draft = {};
+    let richCleanups = [];
+
+    const clearRich = () => {
+      for (const cleanup of richCleanups.splice(0)) cleanup();
+    };
 
     const showError = (err) => {
       error.textContent = err instanceof Error ? err.message : String(err);
@@ -98,6 +112,7 @@ export function activate(ctx) {
 
     function renderQuestion() {
       flushCurrent = () => {};
+      clearRich();
       stage.replaceChildren();
       error.textContent = "";
       if (!quiz) return;
@@ -108,7 +123,7 @@ export function activate(ctx) {
         const summary = el("div", { class: "quiz-result" });
         summary.append(el("h2", { text: `Score ${quiz.result.correct} / ${quiz.result.total}` }));
         if (quiz.teachingUpdate?.content) {
-          summary.append(el("p", { class: "teaching-followup", text: quiz.teachingUpdate.content }));
+          richCleanups.push(mountRichText(summary, quiz.teachingUpdate.content, signal, "teaching-followup"));
         }
         if (!embedded && options.onDone) {
           const back = el("button", { type: "button", class: "quiz-button", text: "Back to topics" });
@@ -119,13 +134,11 @@ export function activate(ctx) {
         for (const item of quiz.result.items) {
           const question = quiz.questions.find(entry => entry.id === item.id);
           const card = el("article", { class: "quiz-card" });
-          card.append(
-            el("strong", { text: question.prompt }),
-            el("p", { class: item.correct ? "ok" : "bad", text: item.correct ? "Correct" : "Incorrect" }),
-          );
-          if (!item.correct && item.expected) card.append(el("p", { text: `Expected: ${item.expected}` }));
+          richCleanups.push(mountRichText(card, question.prompt, signal, "quiz-prompt"));
+          card.append(el("p", { class: item.correct ? "ok" : "bad", text: item.correct ? "Correct" : "Incorrect" }));
+          if (!item.correct && item.expected) richCleanups.push(mountRichText(card, `Expected: ${item.expected}`, signal));
           if (item.stdout) card.append(el("pre", { text: item.stdout }));
-          if (question.explanation) card.append(el("p", { class: "quiz-explain", text: question.explanation }));
+          if (question.explanation) richCleanups.push(mountRichText(card, question.explanation, signal, "quiz-explain"));
           stage.append(card);
         }
         options.onSubmitted?.(quiz);
@@ -135,21 +148,31 @@ export function activate(ctx) {
       const question = quiz.questions[index];
       status.textContent = `${quiz.title} · question ${index + 1} of ${quiz.questions.length}`;
       const card = el("article", { class: "quiz-card" });
-      card.append(el("strong", { class: "quiz-prompt", text: question.prompt }));
+      richCleanups.push(mountRichText(card, question.prompt, signal, "quiz-prompt"));
       if (question.type === "multiple_choice") {
         const choices = el("div", { class: "choices" });
         const selected = currentAnswer(question).choiceIndex;
         question.choices.forEach((choice, choiceIndex) => {
+          const choose = () => {
+            draft[question.id] = { choiceIndex };
+            ctx.call("answer", { questionId: question.id, answer: draft[question.id] }).catch(showError);
+            renderQuestion();
+          };
+          if (hasDiagramFence(choice)) {
+            const wrap = el("div", { class: selected === choiceIndex ? "quiz-choice is-selected" : "quiz-choice" });
+            richCleanups.push(mountRichText(wrap, choice, signal));
+            const button = el("button", { type: "button", class: "quiz-button", text: "Choose this figure" });
+            button.addEventListener("click", choose, { signal });
+            wrap.append(button);
+            choices.append(wrap);
+            return;
+          }
           const button = el("button", {
             type: "button",
             class: selected === choiceIndex ? "quiz-choice is-selected" : "quiz-choice",
             text: choice,
           });
-          button.addEventListener("click", () => {
-            draft[question.id] = { choiceIndex };
-            ctx.call("answer", { questionId: question.id, answer: draft[question.id] }).catch(showError);
-            renderQuestion();
-          }, { signal });
+          button.addEventListener("click", choose, { signal });
           choices.append(button);
         });
         card.append(choices);
@@ -259,6 +282,7 @@ export function activate(ctx) {
     loadQuiz().catch(showError);
     return () => {
       stopTimer();
+      clearRich();
       root.remove();
     };
   }
@@ -362,6 +386,7 @@ export function activate(ctx) {
     const wrap = el("div", { class: "choices" });
     const choices = context.input.payload.choices || [];
     let selected = context.answer?.status === "ready" ? context.answer.value.choiceIndex : null;
+    const cleanups = [];
     const buttons = choices.map((choice, index) => {
       const button = el("button", { type: "button", class: selected === index ? "quiz-choice is-selected" : "quiz-choice", text: choice });
       button.addEventListener("click", () => {
@@ -384,7 +409,10 @@ export function activate(ctx) {
         if (next.answer?.status === "ready") selected = next.answer.value.choiceIndex;
       },
       focus() { buttons[0]?.focus(); },
-      dispose() { wrap.remove(); },
+      dispose() {
+        for (const cleanup of cleanups) cleanup();
+        wrap.remove();
+      },
     };
   }
 

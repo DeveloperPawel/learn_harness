@@ -209,20 +209,42 @@ async def handle(request: dict) -> dict:
     return {}
 
 
+def write_result(result: dict) -> None:
+    json.dump(result, sys.stdout)
+    sys.stdout.write("\n")
+    sys.stdout.flush()
+
+
+def run_request(request: object) -> dict:
+    if not isinstance(request, dict):
+        fail("Invalid request.")
+    return asyncio.run(handle(request))
+
+
+def worker() -> int:
+    for raw in sys.stdin:
+        line = raw.strip()
+        if not line:
+            continue
+        try:
+            request = json.loads(line)
+            write_result(run_request(request))
+        except Exception as exc:  # noqa: BLE001
+            write_result({"ok": False, "error": str(exc)})
+    return 0
+
+
 def main() -> int:
     parser = argparse.ArgumentParser()
-    parser.parse_args()
+    parser.add_argument("--worker", action="store_true")
+    args = parser.parse_args()
+    if args.worker:
+        return worker()
     try:
-        request = json.load(sys.stdin)
-        if not isinstance(request, dict):
-            fail("Invalid request.")
-        result = asyncio.run(handle(request))
-        json.dump(result, sys.stdout)
-        sys.stdout.write("\n")
+        write_result(run_request(json.load(sys.stdin)))
         return 0
     except Exception as exc:  # noqa: BLE001
-        json.dump({"ok": False, "error": str(exc)}, sys.stdout)
-        sys.stdout.write("\n")
+        write_result({"ok": False, "error": str(exc)})
         return 1
 
 

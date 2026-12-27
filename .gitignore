@@ -9,3 +9,7 @@ MCAT
 .env
 .env.local
 .env*.local
+plugins/*/node_modules/
+plugins/mermaid-diagrams/dist/
+plugins/teaching-quiz/dist/
+plugins/anki-flashcards/dist/

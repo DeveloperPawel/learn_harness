@@ -79,7 +79,10 @@ function teachingContent(quiz, band) {
   if (custom) return custom;
   const missed = (quiz.result.items || [])
     .filter(item => !item.correct)
-    .map(item => quiz.questions.find(question => question.id === item.id)?.prompt || item.id);
+    .map(item => {
+      const prompt = quiz.questions.find(question => question.id === item.id)?.prompt || item.id;
+      return String(prompt).replace(/```diagram[\s\S]*?```/g, '[diagram]').replace(/\s+/g, ' ').trim();
+    });
   const score = `${quiz.result.correct}/${quiz.result.total}`;
   if (band === 'high') return `Score ${score}. This section holds. Continue to the next idea.`;
   if (band === 'mid') return `Score ${score}. Review the missed items before moving on: ${missed.join('; ') || 'the missed questions'}.`;
@@ -278,7 +281,9 @@ function generationPrompt(input) {
     'multiple_choice also has choices (array of strings) and answerIndex (0-based).',
     'short_answer also has accepted (array of acceptable answers).',
     'coding also has language, starterCode, and tests.expectedStdout.',
-    'Do not include markdown fences.',
+    'Prompts, choices, and explanations may use markdown.',
+    'When a question needs a process or pathway, include a ```diagram fence with official Mermaid flowchart or sequence syntax.',
+    'Keep the diagram as given information, not the hidden answer.',
   ].join(' ');
 }
 
@@ -764,6 +769,7 @@ exports.activate = ctx => {
       'After a section holds together, call quiz_offer. That places a Take quiz button in the teaching page.',
       'Supply questions, or a topic so the quiz can be generated.',
       'Quizzes may include multiple choice, short answer, and coding in python, csharp, java, or javascript.',
+      'A prompt, choice, or explanation may include a ```diagram fence when the item needs an animated process or pathway.',
       'Set followUp.high, followUp.mid, and followUp.low to the teaching text that should replace the lesson after each score band.',
       'High is 80 percent or better, mid is 50 to 79 percent, and low is below 50 percent.',
       'The learner takes the quiz in the same teaching window. The button is replaced by the quiz, then by the score follow-up.',

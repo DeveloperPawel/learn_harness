@@ -6,8 +6,14 @@ SRC="$ROOT/plugins/teaching-quiz"
 DATA="${LH_DATA_DIR:-$ROOT/learnharness-data}"
 DEST="$DATA/plugins/teaching-quiz"
 
+if [[ ! -d "$SRC/node_modules/esbuild" || ! -d "$SRC/node_modules/mermaid" ]]; then
+  npm --prefix "$SRC" install
+fi
+
+npm --prefix "$SRC" run build
+
 mkdir -p "$DEST/dist" "$DEST/data"
-cp "$SRC/manifest.json" "$SRC/main.js" "$SRC/backend.cjs" "$SRC/styles.css" "$SRC/drills.cjs" "$DEST/dist/"
+cp "$SRC/dist/manifest.json" "$SRC/dist/main.js" "$SRC/dist/backend.cjs" "$SRC/dist/styles.css" "$SRC/dist/drills.cjs" "$DEST/dist/"
 
 python3 - << PY
 import json

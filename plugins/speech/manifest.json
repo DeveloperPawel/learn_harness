@@ -3,9 +3,9 @@
   "id": "speech",
   "name": "Speech",
   "icon": "volume-2",
-  "version": "0.3.5",
+  "version": "0.4.2",
   "minAppVersion": "0.9.0",
-  "description": "Speaks teaching text as it is written on screen with ElevenLabs, and lets practice agents speak lesson lines.",
+  "description": "Speaks teaching text as it is written, prepares reusable Read-session audio, and lets playback speed run from 1x to 2.5x.",
   "main": "main.js",
   "backend": "backend.cjs",
   "styles": "styles.css"

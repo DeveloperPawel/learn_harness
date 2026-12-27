@@ -11,8 +11,18 @@ if [[ ! -x "$ROOT/.venv-anki/bin/python" ]]; then
   exit 1
 fi
 
+if ! "$ROOT/.venv-anki/bin/python" -c "import dotenv, elevenlabs, matplotlib" >/dev/null 2>&1; then
+  uv pip install --python "$ROOT/.venv-anki/bin/python" python-dotenv elevenlabs matplotlib
+fi
+
+if [[ ! -d "$SRC/node_modules/esbuild" || ! -d "$SRC/node_modules/mermaid" ]]; then
+  npm --prefix "$SRC" install
+fi
+
+npm --prefix "$SRC" run build
+
 mkdir -p "$DEST/dist" "$DEST/data"
-cp "$SRC/manifest.json" "$SRC/main.js" "$SRC/backend.cjs" "$SRC/styles.css" "$DEST/dist/"
+cp "$SRC/dist/manifest.json" "$SRC/dist/main.js" "$SRC/dist/backend.cjs" "$SRC/dist/styles.css" "$DEST/dist/"
 
 python3 - << PY
 import json

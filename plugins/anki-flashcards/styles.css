@@ -23,7 +23,8 @@
   font-size: 1rem;
 }
 
-.anki-flashcards .anki-decks {
+.anki-flashcards .anki-decks,
+.anki-flashcards .anki-cards {
   display: grid;
   gap: 0.5rem;
 }
@@ -40,4 +41,113 @@
 
 .anki-flashcards [role="alert"] {
   color: #b42318;
+}
+
+.anki-side {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 0.75rem;
+  align-items: start;
+}
+
+.anki-block {
+  min-width: 0;
+}
+
+.anki-block.place-left {
+  grid-column: 1;
+}
+
+.anki-block.place-center,
+.anki-block.place-above,
+.anki-block.place-below,
+.anki-block-diagram {
+  grid-column: 1 / -1;
+}
+
+.anki-block.place-right {
+  grid-column: 2;
+}
+
+.anki-block-diagram .lh-diagram-stage svg {
+  min-height: 7rem;
+}
+
+.anki-block.place-above {
+  order: -1;
+}
+
+.anki-block.place-below {
+  order: 1;
+}
+
+.anki-block.align-center,
+.anki-block.align-center .anki-text {
+  text-align: center;
+}
+
+.anki-block.align-right,
+.anki-block.align-right .anki-text {
+  text-align: right;
+}
+
+.anki-block img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  border-radius: 0.4rem;
+}
+
+.anki-audio-text,
+.anki-meta {
+  margin: 0;
+  color: var(--muted-foreground, #8d8d8d);
+  font-size: 0.9rem;
+}
+
+.lh-diagram {
+  display: grid;
+  gap: 0.55rem;
+  margin: 0.6rem 0;
+  max-width: 100%;
+}
+
+.lh-diagram-stage {
+  overflow: auto;
+  max-width: 100%;
+}
+
+.lh-diagram-stage svg {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+.lh-diagram-status {
+  margin: 0;
+  color: var(--muted-foreground, #8d8d8d);
+  font-size: 0.85rem;
+}
+
+.lh-diagram-controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+}
+
+.lh-diagram-controls button {
+  appearance: none;
+  border: 1px solid var(--border, #434343);
+  border-radius: 0.45rem;
+  background: var(--accent, #2a2a2a);
+  color: inherit;
+  font: inherit;
+  padding: 0.3rem 0.65rem;
+  cursor: pointer;
+}
+
+.lh-diagram-error {
+  margin: 0;
+  white-space: pre-wrap;
+  font-size: 0.9rem;
 }
