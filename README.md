@@ -25,12 +25,13 @@ This folder is a local study harness built on [LearnHarness](https://github.com/
 | `scripts/connect_docker_models.sh` | Probes Docker Model Runner and connects already-pulled models |
 | `scripts/install_anki_venv.sh` | Creates `.venv-anki` and installs Anki plus the flashcard Python packages |
 | `scripts/install_reach_venv.sh` | Creates `.venv-reach` and installs the local Agent Reach clone |
+| `scripts/install_pipecat_venv.sh` | Creates `.venv-pipecat` and installs the local Pipecat clone plus speech packages |
 | `study/` | Optional curriculum map and session prompts |
-| `start.sh` | Installs LearnHarness npm dependencies, creates the Anki and Agent Reach environments, installs plugins, and starts LearnHarness in desktop mode |
+| `start.sh` | Installs LearnHarness npm dependencies, creates the Anki, Agent Reach, and Pipecat environments, installs plugins, and starts LearnHarness in desktop mode |
 
 ## Start studying
 
-1. Run `./start.sh` from this folder. The first run installs LearnHarness npm dependencies and creates `.venv-anki` and `.venv-reach` if they are missing.
+1. Run `./start.sh` from this folder. The first run installs LearnHarness npm dependencies and creates `.venv-anki`, `.venv-reach`, and `.venv-pipecat` if they are missing.
 2. In LearnHarness, open **Settings → Providers** and connect a model. Choose **Strong**, **Cheap**, and **Vision** models. The current slots stay on OpenAI: Strong `openai/gpt-6.2-sol`, Cheap `openai/gpt-6.1-sol`, and Vision `openai/gpt-6.3-astra`.
 3. Docker Model Runner is an extra provider. `./start.sh` and `./scripts/connect_docker_models.sh` include only models that are already pulled at `http://localhost:12434/engines/v1`. If none are pulled, LearnHarness stays unchanged. After connect, the script pins each Docker model's context to the runner's slot size and sets maximum output to 8192, because Docker's model list omits those limits. After `docker model pull ...`, rerun `./scripts/connect_docker_models.sh` or reconnect in **Settings → Providers → Custom endpoint** so the picker refreshes. Teaching continues on the current OpenAI slots unless you choose a Docker model later.
 4. Open **Anki flashcards** from the sidebar to browse cards, or start a Teach, Practice, or Read session and ask the agent to manage cards.

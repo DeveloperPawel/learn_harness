@@ -6,14 +6,7 @@ SRC="$ROOT/plugins/speech"
 DATA="${LH_DATA_DIR:-$ROOT/learnharness-data}"
 DEST="$DATA/plugins/speech"
 
-if [[ ! -x "$ROOT/.venv-pipecat/bin/python" ]]; then
-  echo "Pipecat is missing. Create $ROOT/.venv-pipecat and install the local pipecat clone."
-  exit 1
-fi
-
-if ! "$ROOT/.venv-pipecat/bin/python" -c "import dotenv, elevenlabs" >/dev/null 2>&1; then
-  uv pip install --python "$ROOT/.venv-pipecat/bin/python" python-dotenv elevenlabs
-fi
+"$ROOT/scripts/install_pipecat_venv.sh"
 
 mkdir -p "$DEST/dist" "$DEST/data"
 cp "$SRC/manifest.json" "$SRC/main.js" "$SRC/backend.cjs" "$SRC/styles.css" "$DEST/dist/"

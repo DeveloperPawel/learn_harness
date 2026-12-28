@@ -42,6 +42,7 @@ mkdir -p "$LH_DATA_DIR"
 "$ROOT/scripts/install_teaching_quiz.sh"
 "$ROOT/scripts/install_reach_venv.sh"
 "$ROOT/scripts/install_teaching_research.sh"
+"$ROOT/scripts/install_pipecat_venv.sh"
 "$ROOT/scripts/install_speech_plugin.sh"
 "$ROOT/scripts/install_topview_plugin.sh"
 "$ROOT/scripts/connect_docker_models.sh" || true
