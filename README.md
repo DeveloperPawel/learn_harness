@@ -25,7 +25,7 @@ This folder is a local study harness built on [LearnHarness](https://github.com/
 | `scripts/connect_docker_models.sh` | Probes Docker Model Runner and connects already-pulled models |
 | `scripts/install_anki_venv.sh` | Creates `.venv-anki` and installs Anki plus the flashcard Python packages |
 | `scripts/install_reach_venv.sh` | Creates `.venv-reach` and installs the local Agent Reach clone |
-| `scripts/install_pipecat_venv.sh` | Creates `.venv-pipecat` and installs the local Pipecat clone plus speech packages |
+| `scripts/install_pipecat_venv.sh` | Creates `.venv-pipecat` and installs the local Pipecat clone, ONNX Runtime, and speech packages |
 | `study/` | Optional curriculum map and session prompts |
 | `start.sh` | Installs LearnHarness npm dependencies, creates the Anki, Agent Reach, and Pipecat environments, installs plugins, and starts LearnHarness in desktop mode |
 
