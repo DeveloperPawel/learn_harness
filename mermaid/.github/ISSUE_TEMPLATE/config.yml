@@ -1,0 +1,24 @@
+# Every issue starts from a form, so it gets its issue type and `needs: triage` (D954).
+blank_issues_enabled: false
+contact_links:
+  - name: Discussions
+    url: https://github.com/mermaid-js/mermaid/discussions
+    about: Share what you've made, or talk an idea through before it becomes an issue.
+  - name: Report a vulnerability
+    url: https://github.com/mermaid-js/.github/blob/main/SECURITY.md
+    about: Please don't open a public issue for it. Our security policy says how to report it.
+  - name: Discord
+    url: https://discord.gg/sKeNQX4Wtj
+    about: Join our Community on Discord for Help and a casual chat.
+  - name: Documentation
+    url: https://mermaid.js.org
+    about: Read our documentation for all that Mermaid.js can offer.
+  - name: Live Editor
+    url: https://mermaid.live
+    about: Try the live editor to preview graphs in no time.
+  - name: Live Editor - Develop
+    url: https://develop.git.mermaid.live
+    about: Try unreleased changes in the develop branch.
+  - name: Live Editor - Next
+    url: https://next.git.mermaid.live
+    about: Try unreleased changes in the next branch.

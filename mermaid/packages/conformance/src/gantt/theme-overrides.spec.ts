@@ -1,0 +1,177 @@
+/**
+ * Gantt's theme-table colours in the five classic themes under the override matrix of
+ * `override-matrix.ts` (D654, D658): every colour variable that resolves has the value of `V13`
+ * with no override and under each override. `V13` holds v13's own values, printed by the capture
+ * tool (`override-matrix.ts` says how to run it); a value that changes on purpose is pasted again
+ * from the tool.
+ */
+
+import { gantt } from '@mermaid-js/diagram-gantt';
+import { describe } from 'vitest';
+import { describeDiagramOverrides, type ReferenceTable } from '../override-matrix.ts';
+
+/** v13's gantt colours: `capture-theme-overrides.ts gantt`. */
+const V13: ReferenceTable = {
+  default: {
+    sectionBkgColor: { none: '#9898d1', 'mainBkg:light': '#d1a82a', 'mainBkg:dark': '#162938' },
+    altSectionBkgColor: '#ffffff',
+    sectionBkgColor2: { none: '#9898d1', 'mainBkg:light': '#d1a82a', 'mainBkg:dark': '#162938' },
+    excludeBkgColor: '#eeeeee',
+    gridColor: '#d3d3d3',
+    todayLineColor: '#ff0000',
+    vertLineColor: '#333333',
+    taskBkgColor: { none: '#ececff', 'mainBkg:light': '#ffd966', 'mainBkg:dark': '#2a4d69' },
+    taskBorderColor: '#c7c7f1',
+    activeTaskBkgColor: { none: '#ffffff', 'mainBkg:light': '#fff6db', 'mainBkg:dark': '#508ab9' },
+    activeTaskBorderColor: '#333333',
+    doneTaskBkgColor: { none: '#d3d3d3', darkMode: '#ffffff' },
+    doneTaskBorderColor: '#808080',
+    critBkgColor: '#ff0000',
+    critBorderColor: '#ff8888',
+    taskTextColor: '#333333',
+    critTextColor: '#000000',
+    taskTextOutsideColor: '#333333',
+    taskTextDarkColor: '#333333',
+  },
+  dark: {
+    sectionBkgColor: { none: '#000000', 'mainBkg:light': '#ffc61a', 'mainBkg:dark': '#142532' },
+    altSectionBkgColor: '#ffffff',
+    sectionBkgColor2: { none: '#000000', 'mainBkg:light': '#ffc61a', 'mainBkg:dark': '#142532' },
+    excludeBkgColor: '#eeeeee',
+    gridColor: '#d3d3d3',
+    todayLineColor: '#ff0000',
+    vertLineColor: '#d3d3d3',
+    taskBkgColor: { none: '#1f2020', 'mainBkg:light': '#ffd966', 'mainBkg:dark': '#2a4d69' },
+    taskBorderColor: '#cccccc',
+    activeTaskBkgColor: { none: '#595c5c', 'mainBkg:light': '#fff6db', 'mainBkg:dark': '#508ab9' },
+    activeTaskBorderColor: '#d3d3d3',
+    doneTaskBkgColor: { none: '#474949', 'mainBkg:light': '#ffedb8', 'mainBkg:dark': '#4178a3' },
+    doneTaskBorderColor: '#808080',
+    critBkgColor: '#990000',
+    critBorderColor: '#ff8888',
+    taskTextColor: '#cccccc',
+    critTextColor: '#cccccc',
+    taskTextOutsideColor: '#cccccc',
+    taskTextDarkColor: { none: '#ffffff', 'mainBkg:light': '#cccccc' },
+  },
+  forest: {
+    sectionBkgColor: { none: '#98b25c', 'mainBkg:light': '#d1a82a', 'mainBkg:dark': '#162938' },
+    altSectionBkgColor: '#ffffff',
+    sectionBkgColor2: { none: '#98b25c', 'mainBkg:light': '#d1a82a', 'mainBkg:dark': '#162938' },
+    excludeBkgColor: '#eeeeee',
+    gridColor: '#d3d3d3',
+    todayLineColor: '#ff0000',
+    vertLineColor: '#000000',
+    taskBkgColor: { none: '#cde498', 'mainBkg:light': '#ffd966', 'mainBkg:dark': '#2a4d69' },
+    taskBorderColor: '#abb594',
+    activeTaskBkgColor: { none: '#fafcf5', 'mainBkg:light': '#fff6db', 'mainBkg:dark': '#508ab9' },
+    activeTaskBorderColor: '#000000',
+    doneTaskBkgColor: { none: '#d3d3d3', darkMode: '#ecf5d9' },
+    doneTaskBorderColor: '#808080',
+    critBkgColor: '#ff0000',
+    critBorderColor: '#ff8888',
+    taskTextColor: '#000000',
+    critTextColor: '#000000',
+    taskTextOutsideColor: '#000000',
+    taskTextDarkColor: '#000000',
+  },
+  neutral: {
+    sectionBkgColor: { none: '#aeaeae', 'mainBkg:light': '#d1a82a', 'mainBkg:dark': '#162938' },
+    altSectionBkgColor: '#ffffff',
+    sectionBkgColor2: { none: '#aeaeae', 'mainBkg:light': '#d1a82a', 'mainBkg:dark': '#162938' },
+    excludeBkgColor: '#eeeeee',
+    gridColor: '#d3d3d3',
+    todayLineColor: '#ff0000',
+    vertLineColor: '#666666',
+    taskBkgColor: { none: '#eeeeee', 'mainBkg:light': '#ffd966', 'mainBkg:dark': '#2a4d69' },
+    taskBorderColor: '#d4d4d4',
+    activeTaskBkgColor: { none: '#ffffff', 'mainBkg:light': '#fff6db', 'mainBkg:dark': '#508ab9' },
+    activeTaskBorderColor: '#666666',
+    doneTaskBkgColor: { none: '#d3d3d3', darkMode: '#ffffff' },
+    doneTaskBorderColor: '#808080',
+    critBkgColor: '#ff0000',
+    critBorderColor: '#ff8888',
+    taskTextColor: '#000000',
+    critTextColor: '#000000',
+    taskTextOutsideColor: '#000000',
+    taskTextDarkColor: '#000000',
+  },
+  base: {
+    sectionBkgColor: {
+      none: '#d1bb8b',
+      'primaryColor:light': '#d1a82a',
+      'primaryColor:dark': '#162938',
+      'mainBkg:light': '#d1a82a',
+      'mainBkg:dark': '#162938',
+    },
+    altSectionBkgColor: '#ffffff',
+    sectionBkgColor2: {
+      none: '#d1bb8b',
+      'primaryColor:light': '#d1a82a',
+      'primaryColor:dark': '#162938',
+      'mainBkg:light': '#d1a82a',
+      'mainBkg:dark': '#162938',
+    },
+    excludeBkgColor: '#eeeeee',
+    gridColor: '#d3d3d3',
+    todayLineColor: '#ff0000',
+    vertLineColor: {
+      none: '#0b0b0b',
+      'background:light': '#002699',
+      'background:dark': '#d5b296',
+      'lineColor:light': '#ffd966',
+      'lineColor:dark': '#2a4d69',
+    },
+    taskBkgColor: {
+      none: '#fff4dd',
+      'primaryColor:light': '#ffd966',
+      'primaryColor:dark': '#2a4d69',
+      'mainBkg:light': '#ffd966',
+      'mainBkg:dark': '#2a4d69',
+    },
+    taskBorderColor: {
+      none: '#d9cfbc',
+      'primaryColor:light': '#d9b857',
+      'primaryColor:dark': '#244159',
+      darkMode: '#fff6e4',
+    },
+    activeTaskBkgColor: {
+      none: '#ffffff',
+      'primaryColor:light': '#fff6db',
+      'primaryColor:dark': '#508ab9',
+      'mainBkg:light': '#fff6db',
+      'mainBkg:dark': '#508ab9',
+    },
+    activeTaskBorderColor: {
+      none: '#0b0b0b',
+      'background:light': '#002699',
+      'background:dark': '#d5b296',
+      'lineColor:light': '#ffd966',
+      'lineColor:dark': '#2a4d69',
+    },
+    doneTaskBkgColor: { none: '#d3d3d3', darkMode: '#ffffff' },
+    doneTaskBorderColor: '#808080',
+    critBkgColor: '#ff0000',
+    critBorderColor: '#ff8888',
+    taskTextColor: {
+      none: '#333333',
+      'primaryTextColor:light': '#ffd966',
+      'primaryTextColor:dark': '#2a4d69',
+    },
+    critTextColor: '#000000',
+    taskTextOutsideColor: {
+      none: '#333333',
+      'primaryTextColor:light': '#ffd966',
+      'primaryTextColor:dark': '#2a4d69',
+    },
+    taskTextDarkColor: {
+      none: '#333333',
+      'primaryTextColor:light': '#ffd966',
+      'primaryTextColor:dark': '#2a4d69',
+    },
+  },
+};
+
+describe('gantt colours under one override (D654, D658)', () => {
+  describeDiagramOverrides(gantt.theme, V13);
+});

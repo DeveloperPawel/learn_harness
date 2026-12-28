@@ -1,0 +1,51 @@
+# Labels and the issue type: .github/labels.yml and D954. The triage bot adds the rest.
+name: Bug report
+description: Something in Mermaid doesn't work as documented, slow rendering included.
+type: Bug
+labels:
+  - 'needs: triage'
+
+body:
+  - type: markdown
+    attributes:
+      value: |-
+        Thanks for taking the time to report this. A few things first:
+
+        - **Found a vulnerability?** Please don't open a public issue. Follow our [security policy](https://github.com/mermaid-js/.github/blob/main/SECURITY.md) so we can ship a fix before it's known.
+        - **Got a question?** Use the [Question form](https://github.com/mermaid-js/mermaid/issues/new?template=question.yml) instead.
+        - **Is it fixed already?** Try your diagram in the [Live Editor - Develop](https://develop.git.mermaid.live), which runs the newest code.
+  - type: textarea
+    attributes:
+      label: Description
+      description: What goes wrong?
+      placeholder: When I do ..., ... happens.
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Diagram source
+      description: The diagram text that shows the problem. The smaller, the better.
+      render: text
+  - type: textarea
+    attributes:
+      label: Expected
+      description: What you expected to happen, or what an earlier version rendered.
+  - type: textarea
+    attributes:
+      label: Actual
+      description: What you got instead. A screenshot helps.
+  - type: input
+    attributes:
+      label: Mermaid version
+      description: The exact version you used. `npm ls mermaid` shows it.
+      placeholder: 13.0.0
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Environment
+      description: Where you render (browser, Node, CLI, a Markdown host such as GitHub or a wiki), your bundler, and any config you pass to `initialize()`.
+  - type: textarea
+    attributes:
+      label: Suggested solution
+      description: If you have an idea of what causes it or how to fix it, we'd love to hear it.
