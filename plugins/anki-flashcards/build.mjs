@@ -18,6 +18,9 @@ await build({
   splitting: false,
   logLevel: "info",
   absWorkingDir: root,
+  // player.js lives in the sibling mermaid plugin and imports "mermaid".
+  // Resolve that package from this plugin's own install.
+  nodePaths: [join(root, "node_modules")],
 });
 
 for (const file of ["manifest.json", "backend.cjs", "styles.css"]) {
