@@ -6,14 +6,7 @@ SRC="$ROOT/plugins/anki-flashcards"
 DATA="${LH_DATA_DIR:-$ROOT/learnharness-data}"
 DEST="$DATA/plugins/anki-flashcards"
 
-if [[ ! -x "$ROOT/.venv-anki/bin/python" ]]; then
-  echo "Anki Python library is missing. Create $ROOT/.venv-anki and pip install anki."
-  exit 1
-fi
-
-if ! "$ROOT/.venv-anki/bin/python" -c "import dotenv, elevenlabs, matplotlib" >/dev/null 2>&1; then
-  uv pip install --python "$ROOT/.venv-anki/bin/python" python-dotenv elevenlabs matplotlib
-fi
+"$ROOT/scripts/install_anki_venv.sh"
 
 if [[ ! -d "$SRC/node_modules/esbuild" || ! -d "$SRC/node_modules/mermaid" ]]; then
   npm --prefix "$SRC" install

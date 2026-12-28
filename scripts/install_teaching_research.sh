@@ -6,10 +6,7 @@ SRC="$ROOT/plugins/teaching-research"
 DATA="${LH_DATA_DIR:-$ROOT/learnharness-data}"
 DEST="$DATA/plugins/teaching-research"
 
-if [[ ! -x "$ROOT/.venv-reach/bin/agent-reach" ]]; then
-  echo "Agent Reach is missing. Create $ROOT/.venv-reach and install the local Agent-Reach clone."
-  exit 1
-fi
+"$ROOT/scripts/install_reach_venv.sh"
 
 mkdir -p "$DEST/dist" "$DEST/data"
 cp "$SRC/manifest.json" "$SRC/main.js" "$SRC/backend.cjs" "$SRC/styles.css" "$DEST/dist/"
