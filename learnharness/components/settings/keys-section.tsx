@@ -15,7 +15,7 @@
  *    a paste box on a key the UI cannot make live would mislead.
  *  - OpenRouter is NOT special: one provider among 33, a row only when
  *    stored, otherwise it lives in the Add dropdown like everyone else.
- *  - Providers groups API keys, subscriptions, dictation and search.
+ *  - Providers groups API keys, subscriptions, dictation, speech and search.
  *    Unknown variables stay masked/read-only at the end of Model API keys.
  *
  * API: GET /api/keys (masked statuses + the providers array), PUT
@@ -532,6 +532,7 @@ export function KeysSection({
 
 	const { providerRows, toolRows, unknownRows, addable } = classifyKeys(statuses, providers);
 	const deepgram = toolRows.find(status => status.id === "DEEPGRAM_API_KEY")!;
+	const elevenlabs = toolRows.find(status => status.id === "ELEVENLABS_API_KEY")!;
 
 
 	async function saveNewProvider(p: ProviderKeyInfo, value: string) {
@@ -664,8 +665,25 @@ export function KeysSection({
 					{(engine === "openai" || engine === "groq") && <p className="text-[11px] text-muted-foreground/70">Audio is sent to {engine === "openai" ? "OpenAI" : "Groq"} using your API key.</p>}
 				</>}
 			</SettingsGroup>
+			<SettingsGroup label="Speech" testid="group-speech">
+				<KeyTableRow
+					label={elevenlabs.info?.label ?? "ElevenLabs"}
+					docsUrl={elevenlabs.info?.docsUrl}
+					status={elevenlabs}
+					expanded={openRow === elevenlabs.id}
+					onToggle={() => setOpenRow(openRow === elevenlabs.id ? null : elevenlabs.id)}
+					onSave={async (v) => {
+						const err = await saveKey(elevenlabs.id, v);
+						if (!err) setOpenRow(null);
+						return err;
+					}}
+					onCancel={() => setOpenRow(null)}
+					onDelete={() => deleteKey(elevenlabs.id)}
+					testid="key-elevenlabs_api_key"
+				/>
+			</SettingsGroup>
 			<SettingsGroup label="Search" testid="group-search">
-				{toolRows.filter(status => status.id !== "DEEPGRAM_API_KEY").map((status) => (
+				{toolRows.filter(status => status.id !== "DEEPGRAM_API_KEY" && status.id !== "ELEVENLABS_API_KEY").map((status) => (
 					<KeyTableRow
 						key={status.id}
 						hint={status.id === "DEEPSEEK_SEARCH_API_KEY" ? status.info?.description : undefined}

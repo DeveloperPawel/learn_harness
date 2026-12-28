@@ -37,6 +37,12 @@ export const AUTH_KEYS: readonly AuthKeyInfo[] = [
 		docsUrl: "https://console.deepgram.com/",
 	},
 	{
+		id: "ELEVENLABS_API_KEY",
+		label: "ElevenLabs",
+		description: "Text-to-speech key for teaching speech and Anki card audio.",
+		docsUrl: "https://elevenlabs.io/app/settings/api-keys",
+	},
+	{
 		id: "TAVILY_API_KEY",
 		label: "Tavily",
 		description: "Web-search engine for the researcher sub-agent (AI-native search API). Setting the key activates it — no engine toggle needed.",
@@ -163,6 +169,14 @@ export const CUSTOM_PROVIDER = {
 	label: "Custom endpoint",
 } as const;
 
+/** Speech key offered beside model providers during first-run setup.
+ *  Not a pi-ai model provider — AUTH_PROVIDER_KEYS stays pinned to pi-ai. */
+export const ELEVENLABS_PROVIDER = {
+	id: "elevenlabs",
+	envVar: "ELEVENLABS_API_KEY",
+	label: "ElevenLabs",
+} as const;
+
 /** Every distinct env var a model-provider key rides in (the write side's
  *  writability check — see isProviderEnvVar below; also drives which
  *  PRESENT provider vars surface as status rows). */
@@ -183,7 +197,7 @@ export type KeyShapeResult = { ok: true } | { ok: false; error: string };
  * TRIMMED first (paste hygiene); empty-after-trim always fails.
  *
  * CURATED keys carry family rules (Tavily's tvly-… and Firecrawl's fc-…
- * prefixes; Brave, Exa, Ollama, DeepSeek Search and Deepgram use length floors + paste hygiene only).
+ * prefixes; Brave, Exa, Ollama, DeepSeek Search, Deepgram and ElevenLabs use length floors + paste hygiene only).
  * MODEL-PROVIDER keys use genericProviderKeyGuard below instead (families
  * vary by provider — only paste hygiene applies; owner spec: min length
  * ~12, no whitespace). OPENROUTER_API_KEY moved to the generic guard with
@@ -213,6 +227,7 @@ export function validateKeyShape(id: string, rawValue: string): KeyShapeResult {
 				? nonEmpty(20)
 				: { ok: false, error: `${id} must start with "fc-" (Firecrawl's key format)` };
 		case "DEEPGRAM_API_KEY":
+		case "ELEVENLABS_API_KEY":
 			// No public format — the length floor only catches truncated pastes.
 			return nonEmpty(20);
 		default:

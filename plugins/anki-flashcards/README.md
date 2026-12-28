@@ -6,7 +6,7 @@ The collection is stored at `learnharness-data/plugins/anki-flashcards/data/coll
 
 Plain Basic cards still work. Rich cards use the `LearnHarness Rich` note type. Front and Back can be text or a list of blocks: text, ElevenLabs audio, images, Mermaid diagrams, and plots. Text can include `$...$` and `$$...$$` math. Each block can sit above, below, left, right, or center.
 
-English card audio uses the Rachel voice. Spanish card audio uses the same ElevenLabs `eleven_v3` model with language `es`. The API key is loaded from `.env.local` as `ELEVENLABS_API_KEY`.
+English card audio uses the Rachel voice. Spanish card audio uses the same ElevenLabs `eleven_v3` model with language `es`. The API key is `ELEVENLABS_API_KEY`, saved in **Settings → Providers** or loaded from `.env.local`.
 
 ## Agent tools
 

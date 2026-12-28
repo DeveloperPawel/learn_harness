@@ -2,7 +2,7 @@
 
 LearnHarness community plugin for agent speech during teaching, practice, and reading.
 
-Teaching speech uses the official ElevenLabs Python SDK. The API key is loaded from `.env.local` as `ELEVENLABS_API_KEY`. The teaching voice is Rachel (`21m00Tcm4TlvDq8ikWAM`) with model `eleven_v3`.
+Teaching speech uses the official ElevenLabs Python SDK. The API key is `ELEVENLABS_API_KEY`, saved in **Settings → Providers** or loaded from `.env.local`. The teaching voice is Rachel (`21m00Tcm4TlvDq8ikWAM`) with model `eleven_v3`.
 
 Install the SDK with:
 

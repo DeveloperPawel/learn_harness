@@ -216,7 +216,7 @@ def speak_elevenlabs(text: str, language: str) -> bytes:
 
     api_key = elevenlabs_key()
     if not api_key:
-        fail("ELEVENLABS_API_KEY is missing from .env.local.")
+        fail("ELEVENLABS_API_KEY is missing. Add it in Settings → Providers or .env.local.")
     client = ElevenLabs(api_key=api_key)
     kwargs = {
         "voice_id": ELEVENLABS_VOICE_ID,

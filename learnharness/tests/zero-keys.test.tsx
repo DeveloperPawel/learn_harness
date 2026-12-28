@@ -42,6 +42,10 @@ describe("hasProviderKey — the zero-keys pill's truth", () => {
 		assert.equal(hasProviderKey([status("DEEPGRAM_API_KEY", true)], PROVIDERS), false);
 	});
 
+	it("an ElevenLabs key alone does not count — speech unlocks no models", () => {
+		assert.equal(hasProviderKey([status("ELEVENLABS_API_KEY", true)], PROVIDERS), false);
+	});
+
 	it("absent provider keys = zero keys (the pill shows)", () => {
 		assert.equal(hasProviderKey([status("OPENROUTER_API_KEY", false)], PROVIDERS), false);
 		assert.equal(hasProviderKey([], PROVIDERS), false);
@@ -93,6 +97,18 @@ describe("SetupKeysBody — stage 1's self-contained first-key screen", () => {
 		assert.ok(html.includes('data-testid="setup-key-save"'));
 		assert.ok(html.includes("Save key"));
 		assert.ok(html.includes("OpenRouter"), "the chosen provider's label rides the trigger");
+	});
+
+	it("ElevenLabs uses the speech copy and still asks for an AI provider next", () => {
+		const html = renderToStaticMarkup(
+			createElement(SetupKeysBody, {
+				...base,
+				providers: [...PROVIDERS, { id: "elevenlabs", envVar: "ELEVENLABS_API_KEY", label: "ElevenLabs" }],
+				provider: { id: "elevenlabs", envVar: "ELEVENLABS_API_KEY", label: "ElevenLabs" },
+			}),
+		);
+		assert.ok(html.includes("Paste your ElevenLabs API key for teaching speech and Anki audio. You’ll still pick an AI provider next."));
+		assert.ok(html.includes('data-testid="setup-key-input"'));
 	});
 
 	it("a shape-gate 400 keeps its line inline — no Settings round-trip chrome", () => {

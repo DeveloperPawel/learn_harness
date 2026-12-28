@@ -16,7 +16,7 @@ This folder is a local study harness built on [LearnHarness](https://github.com/
 | `plugins/teaching-research/` | Teaching research plugin for web, YouTube, and GitHub |
 | `pipecat/` | Cloned Pipecat source from https://github.com/pipecat-ai/pipecat |
 | `plugins/speech/` | Agent speech plugin using the ElevenLabs Python SDK |
-| `.env.local` | Local ElevenLabs API key for teaching speech |
+| `.env.local` | Optional local ElevenLabs API key for teaching speech |
 | `topview-browser/` | Official Topview browser plugin 1.1.15 from https://github.com/topviewai/plugins |
 | `plugins/topview/` | Teaching-agent image generation through the Topview browser MCP |
 | `mermaid/` | Cloned Mermaid source from https://github.com/mermaid-js/mermaid |
@@ -32,7 +32,7 @@ This folder is a local study harness built on [LearnHarness](https://github.com/
 ## Start studying
 
 1. Run `./start.sh` from this folder. The first run installs LearnHarness npm dependencies and creates `.venv-anki`, `.venv-reach`, and `.venv-pipecat` if they are missing.
-2. In LearnHarness, open **Settings → Providers** and connect a model. Choose **Strong**, **Cheap**, and **Vision** models. The current slots stay on OpenAI: Strong `openai/gpt-6.2-sol`, Cheap `openai/gpt-6.1-sol`, and Vision `openai/gpt-6.3-astra`.
+2. In LearnHarness, open **Settings → Providers** and connect a model. Choose **Strong**, **Cheap**, and **Vision** models. The current slots stay on OpenAI: Strong `openai/gpt-6.2-sol`, Cheap `openai/gpt-6.1-sol`, and Vision `openai/gpt-6.3-astra`. Add the ElevenLabs key under **Speech** for teaching audio and Anki card audio. First-run setup also offers ElevenLabs beside the model providers.
 3. Docker Model Runner is an extra provider. `./start.sh` and `./scripts/connect_docker_models.sh` include only models that are already pulled at `http://localhost:12434/engines/v1`. If none are pulled, LearnHarness stays unchanged. After connect, the script pins each Docker model's context to the runner's slot size and sets maximum output to 8192, because Docker's model list omits those limits. After `docker model pull ...`, rerun `./scripts/connect_docker_models.sh` or reconnect in **Settings → Providers → Custom endpoint** so the picker refreshes. Teaching continues on the current OpenAI slots unless you choose a Docker model later.
 4. Open **Anki flashcards** from the sidebar to browse cards, or start a Teach, Practice, or Read session and ask the agent to manage cards.
 5. During teaching, the teacher can place a **Take quiz** button on the lesson. The quiz opens in the teaching window and replaces that button. After you finish, the lesson continues from the score. Open **Teaching quiz** for drills organized by teaching topic. The teacher can also search and read public sources with Teaching research. Each teaching session has a **Speak** toggle, and tutor text is spoken as it is written on screen. The next sentence is prepared while the current sentence plays. Authorize Topview once in **Settings → Plugins** so the teacher can generate lesson images. Ask the teacher or practice agent for an animated flowchart, mind map, UML diagram, event model, or sequence diagram when a process, topic tree, structure, or exchange should unfold step by step. A Read session takes a prompt that names a document and asks for certain sections or the entire document; saved audio can be replayed, and speed is a slider from 1x to 2.5x.

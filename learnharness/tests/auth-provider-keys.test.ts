@@ -86,5 +86,6 @@ describe("AUTH_PROVIDER_KEYS — the no-drift pin against pi-ai", () => {
 		assert.deepEqual(AUTH_PROVIDER_ENV_VARS, new Set(deriveProviders().flatMap((p) => p.envVars)));
 		assert.ok(!isProviderEnvVar("OPENROUTER_API_KEYS"), "typo'd name is not one");
 		assert.ok(!isProviderEnvVar("DEEPGRAM_API_KEY"), "curated ≠ provider — separate surfaces");
+		assert.ok(!isProviderEnvVar("ELEVENLABS_API_KEY"), "speech key is curated, not a model provider");
 	});
 });

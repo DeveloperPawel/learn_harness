@@ -36,6 +36,12 @@ cd "$APP"
 export LH_DATA_DIR="${LH_DATA_DIR:-$ROOT/learnharness-data}"
 mkdir -p "$LH_DATA_DIR"
 
+if [[ -f "$ROOT/.env.local" ]]; then
+  set -a
+  source "$ROOT/.env.local"
+  set +a
+fi
+
 "$ROOT/scripts/install_mermaid_plugin.sh"
 "$ROOT/scripts/install_anki_venv.sh"
 "$ROOT/scripts/install_anki_plugin.sh"
