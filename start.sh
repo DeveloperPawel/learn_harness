@@ -4,9 +4,32 @@ set -euo pipefail
 ROOT="$(cd "$(dirname "$0")" && pwd)"
 APP="$ROOT/learnharness"
 
-if [[ ! -d "$APP/node_modules" ]]; then
-  echo "LearnHarness dependencies are missing. From $APP run: npm ci && npm run plugins:setup"
+if ! command -v npm >/dev/null 2>&1; then
+  echo "npm is required to set up LearnHarness."
   exit 1
+fi
+
+if [[ ! -x "$APP/node_modules/.bin/next" || ! -x "$APP/node_modules/.bin/electron" ]]; then
+  echo "Installing LearnHarness npm dependencies"
+  (cd "$APP" && npm ci)
+fi
+
+need_plugin_setup=0
+for plugin in "$APP"/plugins/*/; do
+  [[ -f "${plugin}package.json" ]] || continue
+  if [[ ! -d "${plugin}node_modules" ]]; then
+    need_plugin_setup=1
+    break
+  fi
+  if grep -q '"sdk"' "${plugin}package.json" && [[ ! -d "${plugin}.sdk" ]]; then
+    need_plugin_setup=1
+    break
+  fi
+done
+
+if (( need_plugin_setup )); then
+  echo "Setting up LearnHarness source plugins"
+  (cd "$APP" && npm run plugins:setup)
 fi
 
 cd "$APP"
