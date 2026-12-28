@@ -3,9 +3,9 @@
   "id": "mermaid-diagrams",
   "name": "Mermaid diagrams",
   "icon": "git-branch",
-  "version": "0.1.0",
+  "version": "0.3.0",
   "minAppVersion": "0.9.0",
-  "description": "Animated Mermaid diagrams for teaching, in-line questions, practice, and drills.",
+  "description": "Animated Mermaid flowcharts, mind maps, UML, event models, and sequence diagrams for teaching, in-line questions, practice, and drills.",
   "main": "main.js",
   "backend": "backend.cjs",
   "styles": "styles.css"

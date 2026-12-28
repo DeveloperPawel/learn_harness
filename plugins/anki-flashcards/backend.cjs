@@ -157,7 +157,7 @@ exports.activate = ctx => {
       'Place each block above, below, left, right, or center relative to the side text.',
       'Use Spanish TTS when the card is Spanish or the learner asks to hear Spanish.',
       'Generate a Topview image when the card needs a picture, then attach that URL with anki_attach_image or an image block url.',
-      'Use a Mermaid diagram for pathways and a plot for numeric graphs.',
+      'Use a Mermaid flowchart for pathways, including branches, a mind map for a topic tree, a sequence diagram for ordered exchanges, classDiagram, stateDiagram-v2, or usecase-beta for UML, eventmodeling for UI, command, event, and read-model frames, and a plot for numeric graphs.',
       'Put math in $...$ or $$...$$.',
       'Put cards in a named deck, such as Biology or Study::Biology.',
       'Do not delete decks or cards unless the learner asks.',

@@ -282,7 +282,8 @@ function generationPrompt(input) {
     'short_answer also has accepted (array of acceptable answers).',
     'coding also has language, starterCode, and tests.expectedStdout.',
     'Prompts, choices, and explanations may use markdown.',
-    'When a question needs a process or pathway, include a ```diagram fence with official Mermaid flowchart or sequence syntax.',
+    'When a question needs a process, pathway, topic tree, UML figure, event model, or ordered exchange, include a ```diagram fence with official Mermaid flowchart, mindmap, sequence, classDiagram, stateDiagram-v2, usecase-beta, or eventmodeling syntax.',
+    'Flowcharts may branch, join, or include decisions. Use mindmap for a topic tree. Use classDiagram, stateDiagram-v2, or usecase-beta for UML. Use eventmodeling for UI, command, event, and read-model frames.',
     'Keep the diagram as given information, not the hidden answer.',
   ].join(' ');
 }
@@ -769,7 +770,8 @@ exports.activate = ctx => {
       'After a section holds together, call quiz_offer. That places a Take quiz button in the teaching page.',
       'Supply questions, or a topic so the quiz can be generated.',
       'Quizzes may include multiple choice, short answer, and coding in python, csharp, java, or javascript.',
-      'A prompt, choice, or explanation may include a ```diagram fence when the item needs an animated process or pathway.',
+      'A prompt, choice, or explanation may include a ```diagram fence when the item needs an animated process, pathway, topic tree, UML figure, event model, or ordered exchange.',
+      'Diagrams may use flowchart TD or flowchart LR with branches, joins, and decisions, mindmap for a topic tree, a sequence diagram, classDiagram, stateDiagram-v2, usecase-beta, or eventmodeling.',
       'Set followUp.high, followUp.mid, and followUp.low to the teaching text that should replace the lesson after each score band.',
       'High is 80 percent or better, mid is 50 to 79 percent, and low is below 50 percent.',
       'The learner takes the quiz in the same teaching window. The button is replaced by the quiz, then by the score follow-up.',

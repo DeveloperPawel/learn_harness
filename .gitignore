@@ -5,7 +5,7 @@ learnharness-data/
 .venv-pipecat/
 .DS_Store
 **/__pycache__/
-MCAT
+.epub
 .env
 .env.local
 .env*.local
