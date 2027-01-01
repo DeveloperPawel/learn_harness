@@ -9,8 +9,20 @@ function el(tag, props = {}, children = []) {
   return node;
 }
 
+function audioFromBase64(base64, mime) {
+  const binary = atob(base64);
+  const bytes = new Uint8Array(binary.length);
+  for (let i = 0; i < binary.length; i += 1) bytes[i] = binary.charCodeAt(i);
+  const url = URL.createObjectURL(new Blob([bytes], { type: mime || "audio/wav" }));
+  const audio = new Audio(url);
+  const revoke = () => URL.revokeObjectURL(url);
+  audio.addEventListener("ended", revoke, { once: true });
+  audio.addEventListener("pause", revoke, { once: true });
+  return audio;
+}
+
 function playAudio(base64, mime, speed) {
-  const audio = new Audio(`data:${mime || "audio/wav"};base64,${base64}`);
+  const audio = audioFromBase64(base64, mime);
   audio.playbackRate = speed || 1;
   audio.preservesPitch = true;
   return audio.play().then(() => audio);
@@ -266,10 +278,12 @@ export function activate(ctx) {
     const clipDuration = async (clip) => {
       if (durations.has(clip.key)) return durations.get(clip.key);
       const loaded = await loadClip(clip);
-      const audio = new Audio(`data:${loaded.mime || "audio/mpeg"};base64,${loaded.audio}`);
+      const audio = audioFromBase64(loaded.audio, loaded.mime || "audio/mpeg");
       const duration = await new Promise((resolve, reject) => {
         audio.addEventListener("loadedmetadata", () => resolve(Number.isFinite(audio.duration) ? audio.duration : 0), { once: true });
         audio.addEventListener("error", () => reject(new Error("Could not read clip duration.")), { once: true });
+      }).finally(() => {
+        audio.pause();
       });
       durations.set(clip.key, duration);
       return duration;
@@ -327,7 +341,7 @@ export function activate(ctx) {
         if (gen !== generation || paused) return;
         try {
           stopAudio();
-          localAudio = new Audio(`data:${loaded.mime || "audio/mpeg"};base64,${loaded.audio}`);
+          localAudio = audioFromBase64(loaded.audio, loaded.mime || "audio/mpeg");
           currentAudio = localAudio;
           applySpeed(localAudio);
           if (offset > 0) {

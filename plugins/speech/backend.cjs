@@ -5,9 +5,10 @@ const crypto = require('node:crypto');
 const fs = require('node:fs');
 const path = require('node:path');
 
-const ROOT = '/Users/pawelnawrocki/Documents/mcat';
-const DEFAULT_PYTHON = path.join(ROOT, '.venv-pipecat/bin/python');
-const DEFAULT_SCRIPT = path.join(ROOT, 'plugins/speech/pipecat_speech.py');
+function repoRootFrom(dataDirectory, script) {
+  if (script) return path.resolve(path.dirname(script), '../..');
+  return path.resolve(dataDirectory, '../../../..');
+}
 const SPEAK_FILE = 'speak.json';
 const SPEED_FILE = 'speed.json';
 const AUDIO_DIR = 'audio';
@@ -35,9 +36,11 @@ function readConfig(dataDirectory) {
   const configPath = path.join(dataDirectory, 'config.json');
   let saved = {};
   if (fs.existsSync(configPath)) saved = JSON.parse(fs.readFileSync(configPath, 'utf8'));
+  const root = repoRootFrom(dataDirectory, saved.script);
   return {
-    python: saved.python || DEFAULT_PYTHON,
-    script: saved.script || DEFAULT_SCRIPT,
+    python: saved.python || path.join(root, '.venv-pipecat/bin/python'),
+    script: saved.script || path.join(root, 'plugins/speech/pipecat_speech.py'),
+    root,
   };
 }
 
@@ -237,8 +240,13 @@ exports.activate = ctx => {
     }
     worker = spawn(config.python, [config.script, '--worker'], {
       stdio: ['pipe', 'pipe', 'pipe'],
-      cwd: ROOT,
+      cwd: config.root,
       env: process.env,
+    });
+    let workerError = '';
+    worker.stderr.on('data', chunk => {
+      workerError += chunk;
+      if (workerError.length > 4000) workerError = workerError.slice(-4000);
     });
     worker.stdout.on('data', chunk => {
       workerBuffer += chunk;
@@ -272,7 +280,9 @@ exports.activate = ctx => {
       const pending = workerWait;
       workerWait = [];
       worker = null;
-      for (const waiter of pending) waiter.reject(new Error('Speech worker stopped.'));
+      const detail = workerError.trim();
+      const message = detail ? `Speech worker stopped. ${detail}` : 'Speech worker stopped.';
+      for (const waiter of pending) waiter.reject(new Error(message));
     });
     return worker;
   }
